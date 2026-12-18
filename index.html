@@ -7,235 +7,34 @@
   <meta name="theme-color" content="#071b17">
   <meta name="description" content="Jimma University Muslim Jama Pharmacy Family — Faith, Knowledge, Brotherhood and Excellence.">
   <title>JUMJ Pharma Family | Jimma University</title>
-
-  <style>
-    :root {
-      --bg: #071b17;
-      --surface: #102923;
-      --green: #16a879;
-      --purple: #8b5cf6;
-      --gold: #e9bd59;
-      --white: #f5f8f6;
-      --muted: #b5c7bf;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      background: var(--bg);
-      color: var(--white);
-      font-family: Arial, sans-serif;
-      line-height: 1.7;
-    }
-    a { color: inherit; text-decoration: none; }
-    button, select { font: inherit; }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(7,27,23,.96);
-      border-bottom: 1px solid rgba(233,189,89,.2);
-      backdrop-filter: blur(12px);
-    }
-    .nav {
-      max-width: 1200px;
-      margin: auto;
-      padding: 14px 5%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      color: var(--gold);
-      font-size: 19px;
-    }
-    .logo {
-      width: 45px;
-      height: 45px;
-      border-radius: 50%;
-      background: linear-gradient(135deg,var(--green),var(--purple));
-      display: grid;
-      place-items: center;
-      color: white;
-      font-weight: 900;
-      border: 2px solid var(--gold);
-    }
-    nav { display: flex; align-items: center; gap: 17px; }
-    nav a { font-size: 13px; color: var(--muted); }
-    nav a:hover { color: var(--gold); }
-    .language {
-      background: var(--surface);
-      color: white;
-      border: 1px solid var(--green);
-      border-radius: 8px;
-      padding: 8px;
-    }
-    .menu-btn {
-      display: none;
-      background: transparent;
-      color: white;
-      border: 1px solid var(--green);
-      border-radius: 8px;
-      padding: 7px 12px;
-    }
-
-    .hero {
-      min-height: 590px;
-      padding: 100px 6%;
-      display: flex;
-      align-items: center;
-      text-align: center;
-      justify-content: center;
-      background:
-        radial-gradient(ellipse at 15% 20%,rgba(22,168,121,.22),transparent 40%),
-        radial-gradient(ellipse at 85% 80%,rgba(139,92,246,.22),transparent 40%);
-    }
-    .hero-content { max-width: 850px; }
-    .eyebrow {
-      color: var(--gold);
-      letter-spacing: 3px;
-      font-size: 13px;
-      font-weight: bold;
-      text-transform: uppercase;
-    }
-    h1 {
-      font-size: clamp(38px,7vw,68px);
-      line-height: 1.15;
-      margin: 20px 0;
-    }
-    h1 span { color: var(--gold); }
-    .hero p { color: var(--muted); font-size: 18px; max-width: 700px; margin: auto; }
-    .buttons { margin-top: 30px; display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
-    .btn {
-      display: inline-block;
-      padding: 12px 23px;
-      border-radius: 9px;
-      font-weight: bold;
-      background: var(--green);
-      color: white;
-      border: 1px solid var(--green);
-    }
-    .btn.secondary { background: transparent; border-color: var(--gold); color: var(--gold); }
-    .btn:hover { transform: translateY(-2px); }
-
-    section { padding: 75px 6%; scroll-margin-top: 85px; }
-    .container { max-width: 1150px; margin: auto; }
-    .section-title { text-align: center; margin-bottom: 38px; }
-    .section-title small { color: var(--gold); letter-spacing: 2px; text-transform: uppercase; }
-    h2 { font-size: clamp(28px,4vw,40px); margin: 8px 0; }
-    .section-title p { color: var(--muted); }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
-      gap: 20px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid rgba(255,255,255,.08);
-      padding: 25px;
-      border-radius: 16px;
-      transition: .25s;
-    }
-    .card:hover { transform: translateY(-5px); border-color: var(--green); }
-    .card .symbol { font-size: 30px; margin-bottom: 10px; }
-    .card h3 { color: var(--gold); margin-bottom: 9px; }
-    .card p { color: var(--muted); font-size: 14px; }
-
-    .about-intro {
-      max-width: 850px;
-      text-align: center;
-      margin: auto auto 30px;
-      color: var(--muted);
-    }
-    .highlight {
-      background: linear-gradient(120deg,rgba(22,168,121,.17),rgba(139,92,246,.17));
-      border-top: 1px solid rgba(233,189,89,.2);
-      border-bottom: 1px solid rgba(233,189,89,.2);
-    }
-    .learning-card { border-top: 3px solid var(--green); }
-    .event-card { border-top: 3px solid var(--purple); }
-    .gallery-placeholder {
-      min-height: 150px;
-      border: 1px dashed rgba(233,189,89,.5);
-      border-radius: 12px;
-      display: grid;
-      place-items: center;
-      color: var(--muted);
-      background: rgba(255,255,255,.025);
-      text-align: center;
-      padding: 15px;
-    }
-    .contact { text-align: center; }
-    .contact p { color: var(--muted); margin: 8px 0; }
-    footer {
-      padding: 30px 6%;
-      text-align: center;
-      background: #04110e;
-      color: var(--muted);
-      border-top: 1px solid rgba(233,189,89,.2);
-      font-size: 13px;
-    }
-    footer strong { color: var(--gold); }
-
-    [dir="rtl"] body { font-family: Arial, sans-serif; }
-    [dir="rtl"] .brand { flex-direction: row-reverse; }
-
-    @media(max-width:900px) {
-      nav {
-        display: none;
-        position: absolute;
-        top: 73px;
-        left: 0;
-        right: 0;
-        background: var(--bg);
-        padding: 20px;
-        flex-direction: column;
-        align-items: stretch;
-        border-bottom: 1px solid var(--green);
-      }
-      nav.open { display: flex; }
-      nav a { padding: 7px; }
-      .menu-btn { display: block; }
-      .nav { flex-wrap: wrap; }
-    }
-    @media(max-width:480px) {
-      .brand { font-size: 15px; }
-      .logo { width: 38px; height: 38px; }
-      .hero { min-height: 520px; padding: 75px 6%; }
-      .hero p { font-size: 16px; }
-      section { padding: 58px 5%; }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
-<header>
-  <div class="nav">
+
+<header class="site-header">
+  <div class="nav container">
     <a class="brand" href="#home">
       <div class="logo">JUMJ</div>
       <span>JUMJ Pharma Family</span>
     </a>
 
-    <button class="menu-btn" onclick="toggleMenu()" aria-label="Open navigation">☰</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">
+      ☰
+    </button>
 
-    <nav id="navigation">
-      <a href="#home" data-i="home">Home</a>
-      <a href="#about" data-i="about">About Us</a>
+    <nav id="navigation" class="navigation">
+      <a href="#about" data-i="about">About JUMJ Pharma Family</a>
       <a href="#islamic" data-i="islamic">Islamic Activities</a>
       <a href="#events" data-i="events">Programs & Events</a>
-      <a href="#family" data-i="family">Our Family</a>
-      <a href="#learning" data-i="learning">Pharmacy Learning</a>
-      <a href="#gallery" data-i="gallery">Gallery</a>
-      <a href="#contact" data-i="contact">Contact</a>
+      <a href="#learning" data-i="learning">Pharmacy Education & Learning</a>
+      <a href="#memories" data-i="memories">Our Memories</a>
+      <a href="#achievements" data-i="achievements">Achievements</a>
+      <a href="#contact" data-i="contact">Contact Us</a>
     </nav>
 
-    <select class="language" id="language" onchange="changeLanguage(this.value)" aria-label="Select language">
+    <select class="language" id="language" aria-label="Select language">
       <option value="en">English</option>
       <option value="om">Afaan Oromoo</option>
       <option value="am">አማርኛ</option>
@@ -245,410 +44,398 @@
 </header>
 
 <main>
+
+  <!-- HOME -->
   <section class="hero" id="home">
-    <div class="hero-content">
+    <div class="hero-content container">
       <div class="eyebrow" data-i="welcome">Welcome to our family</div>
-      <h1 data-i="heroTitle">Faith. Knowledge. <span>Brotherhood.</span></h1>
+
+      <h1 data-i="heroTitle">Faith. Knowledge. Brotherhood.</h1>
+
       <p data-i="heroText">
         A community of Muslim pharmacy students at Jimma University,
         united by faith, learning, service and excellence.
       </p>
-      <div class="buttons">
+
+      <div class="hero-buttons">
         <a class="btn" href="#about" data-i="discover">Discover Our Family</a>
         <a class="btn secondary" href="#learning" data-i="explore">Explore Pharmacy Learning</a>
       </div>
     </div>
   </section>
 
-  <section id="about">
+  <!-- ABOUT JUMJ PHARMA FAMILY -->
+  <section id="about" class="section">
     <div class="container">
-      <div class="section-title">
+      <div class="section-heading">
         <small data-i="who">Who We Are</small>
         <h2 data-i="aboutTitle">About JUMJ Pharma Family</h2>
+        <p data-i="aboutText">
+          JUMJ Pharma Family brings together Muslim pharmacy students
+          at Jimma University to grow spiritually, academically and socially.
+          We believe in supporting one another and serving our community.
+        </p>
       </div>
-      <p class="about-intro" data-i="aboutText">
-        JUMJ Pharma Family brings together Muslim pharmacy students
-        at Jimma University to grow spiritually, academically and socially.
-        We believe in supporting one another and serving our community.
-      </p>
-      <div class="grid">
+
+      <div class="card-grid">
         <article class="card">
           <div class="symbol">🎯</div>
           <h3 data-i="mission">Our Mission</h3>
-          <p data-i="missionText">To build a united community grounded in Islamic values, academic excellence and service.</p>
+          <p data-i="missionText">
+            To build a united community grounded in Islamic values,
+            academic excellence and service.
+          </p>
         </article>
+
         <article class="card">
           <div class="symbol">🌟</div>
           <h3 data-i="vision">Our Vision</h3>
-          <p data-i="visionText">To nurture knowledgeable, ethical and compassionate future pharmacy professionals.</p>
+          <p data-i="visionText">
+            To nurture knowledgeable, ethical and compassionate
+            future pharmacy professionals.
+          </p>
         </article>
+
         <article class="card">
           <div class="symbol">🤝</div>
           <h3 data-i="values">Our Values</h3>
-          <p data-i="valuesText">Faith, brotherhood, respect, knowledge, integrity and responsibility.</p>
+          <p data-i="valuesText">
+            Faith, brotherhood, respect, knowledge, integrity and responsibility.
+          </p>
         </article>
+      </div>
+
+      <!-- OUR FAMILY CONTENT PRESERVED INSIDE ABOUT -->
+      <div class="subsection">
+        <div class="section-heading">
+          <small data-i="united">One Community</small>
+          <h2 data-i="familyTitle">Our Family</h2>
+          <p data-i="familyText">
+            Celebrating the students, leaders and members who make our family special.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="symbol">👥</div>
+            <h3 data-i="members">Our Members</h3>
+            <p data-i="membersText">
+              A community connected through faith, friendship and pharmacy education.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="symbol">🌿</div>
+            <h3 data-i="leadership">Leadership</h3>
+            <p data-i="leadershipText">
+              Information about our leadership and committees will be published here.
+            </p>
+          </article>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="highlight" id="islamic">
+  <!-- ISLAMIC ACTIVITIES -->
+  <section id="islamic" class="section highlight">
     <div class="container">
-      <div class="section-title">
+      <div class="section-heading">
         <small data-i="spiritual">Spiritual Growth</small>
         <h2 data-i="islamicTitle">Islamic Activities</h2>
-        <p data-i="islamicText">Strengthening faith and good character together.</p>
+        <p data-i="islamicText">
+          Strengthening faith and good character together.
+        </p>
       </div>
-      <div class="grid">
-        <article class="card">
+
+      <div class="card-grid">
+
+        <a class="card clickable-card" href="#quran">
           <div class="symbol">📖</div>
           <h3 data-i="quran">Quran & Reflection</h3>
-          <p data-i="quranText">Quran recitation, reflection and opportunities to learn together.</p>
-        </article>
-        <article class="card">
+          <p data-i="quranText">
+            Quran recitation, reflection and opportunities to learn together.
+          </p>
+          <span class="card-link" data-i="openSection">Explore section →</span>
+        </a>
+
+        <a class="card clickable-card" href="#lectures">
           <div class="symbol">🕌</div>
           <h3 data-i="lectures">Islamic Lectures</h3>
-          <p data-i="lecturesText">Learning from Islamic teachings and sharing beneficial knowledge.</p>
-        </article>
-        <article class="card">
+          <p data-i="lecturesText">
+            Learning from Islamic teachings and sharing beneficial knowledge.
+          </p>
+          <span class="card-link" data-i="openSection">Explore section →</span>
+        </a>
+
+        <a class="card clickable-card" href="#reminders">
           <div class="symbol">💚</div>
           <h3 data-i="reminders">Reminders & Brotherhood</h3>
-          <p data-i="remindersText">Encouraging one another through reminders, support and good deeds.</p>
+          <p data-i="remindersText">
+            Encouraging one another through reminders, support and good deeds.
+          </p>
+          <span class="card-link" data-i="openSection">Explore section →</span>
+        </a>
+
+      </div>
+
+      <div class="detail-sections">
+
+        <article class="detail-card" id="quran">
+          <h3 data-i="quran">Quran & Reflection</h3>
+          <p data-i="quranDetail">
+            A place for Quran recitation, reflection, learning and sharing beneficial reminders.
+          </p>
         </article>
+
+        <article class="detail-card" id="lectures">
+          <h3 data-i="lectures">Islamic Lectures</h3>
+          <p data-i="lecturesDetail">
+            Islamic talks, lessons and educational lecture materials will be organized here.
+          </p>
+        </article>
+
+        <article class="detail-card" id="reminders">
+          <h3 data-i="reminders">Reminders & Brotherhood</h3>
+          <p data-i="remindersDetail">
+            Short reminders, brotherhood activities and positive community messages.
+          </p>
+        </article>
+
       </div>
     </div>
   </section>
 
-  <section id="events">
+  <!-- PROGRAMS AND EVENTS -->
+  <section id="events" class="section">
     <div class="container">
-      <div class="section-title">
+      <div class="section-heading">
         <small data-i="together">Growing Together</small>
         <h2 data-i="eventsTitle">Programs & Events</h2>
-        <p data-i="eventsText">A place for community activities, gatherings and announcements.</p>
+        <p data-i="eventsText">
+          A place for community activities, gatherings and announcements.
+        </p>
       </div>
-      <div class="grid">
+
+      <div class="card-grid">
         <article class="card event-card">
           <div class="symbol">📅</div>
           <h3 data-i="gatherings">Community Gatherings</h3>
-          <p data-i="gatheringsText">Updates about family gatherings and community programs will appear here.</p>
+          <p data-i="gatheringsText">
+            Updates about family gatherings and community programs will appear here.
+          </p>
         </article>
+
         <article class="card event-card">
           <div class="symbol">🎓</div>
           <h3 data-i="academic">Academic Programs</h3>
-          <p data-i="academicText">Study support, academic discussions and educational activities.</p>
+          <p data-i="academicText">
+            Study support, academic discussions and educational activities.
+          </p>
         </article>
+
         <article class="card event-card">
           <div class="symbol">📢</div>
           <h3 data-i="announcements">Announcements</h3>
-          <p data-i="announcementsText">Important notices and upcoming activities will be shared here.</p>
+          <p data-i="announcementsText">
+            Important notices and upcoming activities will be shared here.
+          </p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="highlight" id="family">
+  <!-- PHARMACY EDUCATION AND LEARNING -->
+  <section id="learning" class="section highlight">
     <div class="container">
-      <div class="section-title">
-        <small data-i="united">One Community</small>
-        <h2 data-i="familyTitle">Our Family</h2>
-        <p data-i="familyText">Celebrating the students, leaders and members who make our family special.</p>
-      </div>
-      <div class="grid">
-        <article class="card">
-          <div class="symbol">👥</div>
-          <h3 data-i="members">Our Members</h3>
-          <p data-i="membersText">A community connected through faith, friendship and pharmacy education.</p>
-        </article>
-        <article class="card">
-          <div class="symbol">🌿</div>
-          <h3 data-i="leadership">Leadership</h3>
-          <p data-i="leadershipText">Information about our leadership and committees will be published here.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="learning">
-    <div class="container">
-      <div class="section-title">
+      <div class="section-heading">
         <small data-i="knowledge">Knowledge for Everyone</small>
         <h2 data-i="learningTitle">Pharmacy Education & Learning</h2>
-        <p data-i="learningText">Open educational resources for pharmacy students and everyone interested in health knowledge.</p>
+        <p data-i="learningText">
+          Open educational resources for pharmacy students and everyone
+          interested in health knowledge.
+        </p>
       </div>
-      <div class="grid">
-        <article class="card learning-card">
+
+      <div class="card-grid">
+
+        <a class="card learning-card clickable-card" href="#pharmacology">
           <div class="symbol">💊</div>
           <h3 data-i="pharmacology">Pharmacology</h3>
-          <p data-i="pharmacologyText">Learn about medicines, their actions, uses and adverse effects.</p>
-        </article>
-        <article class="card learning-card">
+          <p data-i="pharmacologyText">
+            Learn about medicines, their actions, uses and adverse effects.
+          </p>
+        </a>
+
+        <a class="card learning-card clickable-card" href="#clinical">
           <div class="symbol">🧪</div>
           <h3 data-i="clinical">Clinical Pharmacy</h3>
-          <p data-i="clinicalText">Explore patient care, rational medicine use and clinical concepts.</p>
-        </article>
-        <article class="card learning-card">
+          <p data-i="clinicalText">
+            Explore patient care, rational medicine use and clinical concepts.
+          </p>
+        </a>
+
+        <a class="card learning-card clickable-card" href="#materials">
           <div class="symbol">📚</div>
           <h3 data-i="materials">Study Materials</h3>
-          <p data-i="materialsText">A future collection of notes, summaries and learning resources.</p>
-        </article>
-        <article class="card learning-card">
+          <p data-i="materialsText">
+            A collection of notes, summaries and learning resources.
+          </p>
+        </a>
+
+        <a class="card learning-card clickable-card" href="#quizzes">
           <div class="symbol">📝</div>
           <h3 data-i="quizzes">Quizzes & Practice</h3>
-          <p data-i="quizzesText">Test your understanding and strengthen your pharmacy knowledge.</p>
-        </article>
-        <article class="card learning-card">
+          <p data-i="quizzesText">
+            Test your understanding and strengthen your pharmacy knowledge.
+          </p>
+        </a>
+
+        <a class="card learning-card clickable-card" href="#videos">
           <div class="symbol">🎥</div>
           <h3 data-i="videos">Video Lessons</h3>
-          <p data-i="videosText">Educational videos and explanations will be organized here.</p>
-        </article>
-        <article class="card learning-card">
+          <p data-i="videosText">
+            Educational videos and explanations will be organized here.
+          </p>
+        </a>
+
+        <a class="card learning-card clickable-card" href="#drug-info">
           <div class="symbol">🔎</div>
           <h3 data-i="drugInfo">Drug Information</h3>
-          <p data-i="drugInfoText">Explore reliable medicine information and educational references.</p>
+          <p data-i="drugInfoText">
+            Explore reliable medicine information and educational references.
+          </p>
+        </a>
+
+      </div>
+
+      <div class="detail-sections">
+        <article class="detail-card" id="pharmacology">
+          <h3 data-i="pharmacology">Pharmacology</h3>
+          <p data-i="pharmacologyDetail">Medicine learning resources will be added here.</p>
+        </article>
+
+        <article class="detail-card" id="clinical">
+          <h3 data-i="clinical">Clinical Pharmacy</h3>
+          <p data-i="clinicalDetail">Clinical pharmacy learning resources will be added here.</p>
+        </article>
+
+        <article class="detail-card" id="materials">
+          <h3 data-i="materials">Study Materials</h3>
+          <p data-i="materialsDetail">Study notes and learning materials will be organized here.</p>
+        </article>
+
+        <article class="detail-card" id="quizzes">
+          <h3 data-i="quizzes">Quizzes & Practice</h3>
+          <p data-i="quizzesDetail">Practice questions and quizzes will be added here.</p>
+        </article>
+
+        <article class="detail-card" id="videos">
+          <h3 data-i="videos">Video Lessons</h3>
+          <p data-i="videosDetail">Educational video lessons will be organized here.</p>
+        </article>
+
+        <article class="detail-card" id="drug-info">
+          <h3 data-i="drugInfo">Drug Information</h3>
+          <p data-i="drugInfoDetail">Reliable medicine information and references will be added here.</p>
         </article>
       </div>
+
+      <p class="education-note" data-i="educationNote">
+        Educational information is for learning purposes and is not a substitute
+        for professional medical advice.
+      </p>
     </div>
   </section>
 
-  <section class="highlight" id="gallery">
+  <!-- OUR MEMORIES -->
+  <section id="memories" class="section">
     <div class="container">
-      <div class="section-title">
+      <div class="section-heading">
         <small data-i="memories">Our Memories</small>
-        <h2 data-i="galleryTitle">Gallery</h2>
-        <p data-i="galleryText">Moments from our activities, events and community life.</p>
+        <h2 data-i="memoriesTitle">Our Memories</h2>
+        <p data-i="galleryText">
+          Moments from our activities, events and community life.
+        </p>
       </div>
-      <div class="grid">
-        <div class="gallery-placeholder">📷<br><span data-i="photos">Activity Photos</span></div>
-        <div class="gallery-placeholder">🎬<br><span data-i="videosGallery">Event Videos</span></div>
-        <div class="gallery-placeholder">🌙<br><span data-i="moments">Special Moments</span></div>
+
+      <div class="card-grid">
+        <div class="gallery-placeholder">
+          <span>📷</span>
+          <h3 data-i="photos">Activity Photos</h3>
+        </div>
+
+        <div class="gallery-placeholder">
+          <span>🎬</span>
+          <h3 data-i="videosGallery">Event Videos</h3>
+        </div>
+
+        <div class="gallery-placeholder">
+          <span>🌙</span>
+          <h3 data-i="moments">Special Moments</h3>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="achievements">
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements" class="section highlight">
     <div class="container">
-      <div class="section-title">
+      <div class="section-heading">
         <small data-i="success">Celebrating Success</small>
         <h2 data-i="achievementsTitle">Achievements</h2>
-        <p data-i="achievementsText">Recognizing academic excellence, service and community contributions.</p>
+        <p data-i="achievementsText">
+          Recognizing academic excellence, service and community contributions.
+        </p>
       </div>
-      <div class="grid">
+
+      <div class="card-grid">
         <article class="card">
           <div class="symbol">🏆</div>
           <h3 data-i="academicSuccess">Academic Excellence</h3>
-          <p data-i="academicSuccessText">A space to celebrate academic achievements and student success stories.</p>
+          <p data-i="academicSuccessText">
+            A space to celebrate academic achievements and student success stories.
+          </p>
         </article>
+
         <article class="card">
           <div class="symbol">🌍</div>
           <h3 data-i="communityService">Community Service</h3>
-          <p data-i="communityServiceText">Highlighting positive contributions and service to society.</p>
+          <p data-i="communityServiceText">
+            Highlighting positive contributions and service to society.
+          </p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="contact highlight" id="contact">
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
     <div class="container">
-      <div class="section-title">
+      <div class="section-heading">
         <small data-i="connect">Get in Touch</small>
         <h2 data-i="contactTitle">Contact Us</h2>
-        <p data-i="contactText">Connect with JUMJ Pharma Family for information and collaboration.</p>
+        <p data-i="contactText">
+          Connect with JUMJ Pharma Family for information and collaboration.
+        </p>
       </div>
+
       <p><strong data-i="university">Jimma University, Ethiopia</strong></p>
-      <p data-i="social">Our official contact details and social media links will be added here.</p>
+      <p data-i="social">
+        Our official contact details and social media links will be added here.
+      </p>
     </div>
   </section>
+
 </main>
 
-<footer>
+<footer class="site-footer">
   <p><strong>JUMJ Pharma Family</strong></p>
   <p data-i="footer">Faith · Knowledge · Brotherhood · Excellence</p>
-  <p>© <span id="year"></span> JUMJ Pharma Family. <span data-i="rights">All rights reserved.</span></p>
+  <p>
+    © <span id="year"></span> JUMJ Pharma Family.
+    <span data-i="rights">All rights reserved.</span>
+  </p>
 </footer>
 
-<script>
-  const translations = {
-    en: {
-      home:"Home",about:"About Us",islamic:"Islamic Activities",events:"Programs & Events",
-      family:"Our Family",learning:"Pharmacy Learning",gallery:"Gallery",contact:"Contact",
-      welcome:"Welcome to our family",heroTitle:"Faith. Knowledge. Brotherhood.",
-      heroText:"A community of Muslim pharmacy students at Jimma University, united by faith, learning, service and excellence.",
-      discover:"Discover Our Family",explore:"Explore Pharmacy Learning",
-      who:"Who We Are",aboutTitle:"About JUMJ Pharma Family",
-      aboutText:"JUMJ Pharma Family brings together Muslim pharmacy students at Jimma University to grow spiritually, academically and socially. We believe in supporting one another and serving our community.",
-      mission:"Our Mission",missionText:"To build a united community grounded in Islamic values, academic excellence and service.",
-      vision:"Our Vision",visionText:"To nurture knowledgeable, ethical and compassionate future pharmacy professionals.",
-      values:"Our Values",valuesText:"Faith, brotherhood, respect, knowledge, integrity and responsibility.",
-      spiritual:"Spiritual Growth",islamicTitle:"Islamic Activities",islamicText:"Strengthening faith and good character together.",
-      quran:"Quran & Reflection",quranText:"Quran recitation, reflection and opportunities to learn together.",
-      lectures:"Islamic Lectures",lecturesText:"Learning from Islamic teachings and sharing beneficial knowledge.",
-      reminders:"Reminders & Brotherhood",remindersText:"Encouraging one another through reminders, support and good deeds.",
-      together:"Growing Together",eventsTitle:"Programs & Events",eventsText:"A place for community activities, gatherings and announcements.",
-      gatherings:"Community Gatherings",gatheringsText:"Updates about family gatherings and community programs will appear here.",
-      academic:"Academic Programs",academicText:"Study support, academic discussions and educational activities.",
-      announcements:"Announcements",announcementsText:"Important notices and upcoming activities will be shared here.",
-      united:"One Community",familyTitle:"Our Family",familyText:"Celebrating the students, leaders and members who make our family special.",
-      members:"Our Members",membersText:"A community connected through faith, friendship and pharmacy education.",
-      leadership:"Leadership",leadershipText:"Information about our leadership and committees will be published here.",
-      knowledge:"Knowledge for Everyone",learningTitle:"Pharmacy Education & Learning",
-      learningText:"Open educational resources for pharmacy students and everyone interested in health knowledge.",
-      pharmacology:"Pharmacology",pharmacologyText:"Learn about medicines, their actions, uses and adverse effects.",
-      clinical:"Clinical Pharmacy",
-clinicalText:"Explore patient care, rational medicine use and clinical concepts.",
-materials:"Study Materials",
-materialsText:"A future collection of notes, summaries and learning resources.",
-quizzes:"Quizzes & Practice",
-quizzesText:"Test your understanding and strengthen your pharmacy knowledge.",
-videos:"Video Lessons",
-videosText:"Educational videos and explanations will be organized here.",
-drugInfo:"Drug Information",
-drugInfoText:"Explore reliable medicine information and educational references.",
-memories:"Our Memories",
-galleryTitle:"Gallery",
-galleryText:"Moments from our activities, events and community life.",
-photos:"Activity Photos",
-videosGallery:"Event Videos",
-moments:"Special Moments",
-success:"Celebrating Success",
-achievementsTitle:"Achievements",
-achievementsText:"Recognizing academic excellence, service and community contributions.",
-academicSuccess:"Academic Excellence",
-academicSuccessText:"A space to celebrate academic achievements and student success stories.",
-communityService:"Community Service",
-communityServiceText:"Highlighting positive contributions and service to society.",
-connect:"Get in Touch",
-contactTitle:"Contact Us",
-contactText:"Connect with JUMJ Pharma Family for information and collaboration.",
-university:"Jimma University, Ethiopia",
-social:"Our official contact details and social media links will be added here.",
-footer:"Faith · Knowledge · Brotherhood · Excellence",
-rights:"All rights reserved."
-    },
-    om: {
-clinical:"Pharmacy Kiliinikaa",
-clinicalText:"Kunuunsa dhukkubsataa fi itti fayyadama qorichaa sirrii qoradhaa.",
-materials:"Meeshaalee Barnootaa",
-materialsText:"Yaadannoo, cuunfaa fi qabeenya barnootaa gara fuulduraatti ni argattu.",
-quizzes:"Gaaffiiwwan Shaakalaa",
-quizzesText:"Hubannoo keessan qoradhaa fi beekumsa Farmaasii cimsadhaa.",
-videos:"Barnoota Viidiyoo",
-videosText:"Viidiyoon barnootaa fi ibsi asitti ni qindaa'u.",
-drugInfo:"Odeeffannoo Qorichaa",
-drugInfoText:"Odeeffannoo qorichaa amanamaa fi wabiiwwan barnootaa ilaalaa.",
-memories:"Yaadannoo Keenya",
-galleryTitle:"Suuraa",
-galleryText:"Suuraawwan hojiiwwan, taateewwanii fi jireenya hawaasa keenyaa.",
-photos:"Suuraawwan Hojii",
-videosGallery:"Viidiyoo Taateewwanii",
-moments:"Yeroo Addaa",
-success:"Milkaa'ina Kabajuu",
-achievementsTitle:"Milkaa'inoota",
-achievementsText:"Milkaa'ina barnootaa fi tajaajila hawaasaa beekamtii kennuu.",
-academicSuccess:"Milkaa'ina Barnootaa",
-academicSuccessText:"Milkaa'ina barattootaa fi seenaa isaanii kabajuuf bakka.",
-communityService:"Tajaajila Hawaasaa",
-communityServiceText:"Gumaacha gaarii hawaasaaf taasifame agarsiisuu.",
-connect:"Nu Qunnamaa",
-contactTitle:"Nu Qunnamaa",
-contactText:"Odeeffannoo fi tumsaaf Maatii JUMJ Pharma waliin wal qunnamaa.",
-university:"Yuunivarsiitii Jimmaa, Itoophiyaa",
-social:"Teessoon qunnamtii fi miidiyaan hawaasaa keenya asitti ni dabalama.",
-footer:"Iimaana · Beekumsa · Obbolummaa · Cimina",
-rights:"Mirgi hundi eegamaadha."
-    },
-    am: {
-clinical:"ክሊኒካል ፋርማሲ",
-clinicalText:"የታካሚ እንክብካቤን እና ትክክለኛ የመድሃኒት አጠቃቀምን ይመልከቱ።",
-materials:"የትምህርት መርጃዎች",
-materialsText:"ማስታወሻዎች፣ ማጠቃለያዎች እና የትምህርት መርጃዎች ወደፊት እዚህ ይገኛሉ።",
-quizzes:"ጥያቄዎች እና ልምምድ",
-quizzesText:"ግንዛቤዎን ይፈትሹ እና የፋርማሲ እውቀትዎን ያጠናክሩ።",
-videos:"የቪዲዮ ትምህርቶች",
-videosText:"ትምህርታዊ ቪዲዮዎች እና ማብራሪያዎች እዚህ ይደራጃሉ።",
-drugInfo:"የመድሃኒት መረጃ",
-drugInfoText:"አስተማማኝ የመድሃኒት መረጃዎችን እና የትምህርት ምንጮችን ይመልከቱ።",
-memories:"ትዝታዎቻችን",
-galleryTitle:"ማዕከለ ስዕላት",
-galleryText:"ከእንቅስቃሴዎቻችን፣ ዝግጅቶቻችን እና የማህበረሰብ ሕይወታችን ቅጽበቶች።",
-photos:"የእንቅስቃሴ ፎቶዎች",
-videosGallery:"የዝግጅት ቪዲዮዎች",
-moments:"ልዩ ቅጽበቶች",
-success:"ስኬትን ማክበር",
-achievementsTitle:"ስኬቶች",
-achievementsText:"የትምህርት ልቀትን እና የማህበረሰብ አገልግሎትን ማወቅ።",
-academicSuccess:"የትምህርት ስኬት",
-academicSuccessText:"የተማሪዎችን የትምህርት ስኬቶች ለማክበር ቦታ።",
-communityService:"የማህበረሰብ አገልግሎት",
-communityServiceText:"ለማህበረሰቡ የተደረጉ አዎንታዊ አስተዋጽኦዎችን ማሳየት።",
-connect:"ያግኙን",
-contactTitle:"ያግኙን",
-contactText:"ለመረጃ እና ለትብብር ከJUMJ Pharma Family ጋር ይገናኙ።",
-university:"ጂማ ዩኒቨርሲቲ፣ ኢትዮጵያ",
-social:"ይፋዊ የመገናኛ መረጃዎቻችን እና የማህበራዊ ሚዲያ አገናኞቻችን እዚህ ይጨመራሉ።",
-footer:"እምነት · እውቀት · ወንድማማችነት · ልቀት",
-rights:"መብቱ የተጠበቀ ነው።"
-    },
-    ar: {
-clinical:"الصيدلة السريرية",
-clinicalText:"استكشف رعاية المرضى والاستخدام الرشيد للأدوية والمفاهيم السريرية.",
-materials:"المواد الدراسية",
-materialsText:"ستتوفر هنا الملاحظات والملخصات والموارد التعليمية.",
-quizzes:"الاختبارات والتدريب",
-quizzesText:"اختبر فهمك وعزز معرفتك بالصيدلة.",
-videos:"الدروس المصورة",
-videosText:"سيتم تنظيم مقاطع الفيديو والشروحات التعليمية هنا.",
-drugInfo:"معلومات الأدوية",
-drugInfoText:"استكشف معلومات الأدوية الموثوقة والمراجع التعليمية.",
-memories:"ذكرياتنا",
-galleryTitle:"معرض الصور",
-galleryText:"لحظات من أنشطتنا وفعالياتنا وحياتنا المجتمعية.",
-photos:"صور الأنشطة",
-videosGallery:"فيديوهات الفعاليات",
-moments:"لحظات مميزة",
-success:"نحتفي بالنجاح",
-achievementsTitle:"الإنجازات",
-achievementsText:"تقدير التميز الأكاديمي والخدمة والمساهمات المجتمعية.",
-academicSuccess:"التميز الأكاديمي",
-academicSuccessText:"مساحة للاحتفاء بالإنجازات الأكاديمية وقصص نجاح الطلاب.",
-communityService:"خدمة المجتمع",
-communityServiceText:"إبراز المساهمات الإيجابية وخدمة المجتمع.",
-connect:"تواصل معنا",
-contactTitle:"اتصل بنا",
-contactText:"تواصل مع عائلة JUMJ للصيدلة للمعلومات والتعاون.",
-university:"جامعة جيمّا، إثيوبيا",
-social:"ستضاف هنا معلومات الاتصال الرسمية وروابط وسائل التواصل الاجتماعي.",
-footer:"الإيمان · المعرفة · الأخوة · التميز",
-rights:"جميع الحقوق محفوظة."
-    }
-  };
-
-  function changeLanguage(lang) {
-    const dictionary = translations[lang] || translations.en;
-    document.documentElement.lang = lang;
-    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-
-    document.querySelectorAll("[data-i]").forEach(element => {
-      const key = element.getAttribute("data-i");
-      if (dictionary[key]) element.textContent = dictionary[key];
-    });
-
-    localStorage.setItem("jumj-language", lang);
-  }
-
-  function toggleMenu() {
-    document.getElementById("navigation").classList.toggle("open");
-  }
-
-  document.querySelectorAll("nav a").forEach(link => {
-    link.addEventListener("click", () => {
-      document.getElementById("navigation").classList.remove("open");
-    });
-  });
-
-  document.getElementById("year").textContent = new Date().getFullYear();
-
-  const savedLanguage = localStorage.getItem("jumj-language") || "en";
-  document.getElementById("language").value = savedLanguage;
-  changeLanguage(savedLanguage);
-</script>
 </body>
 </html>
