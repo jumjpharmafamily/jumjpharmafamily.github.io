@@ -5,12 +5,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#071b17">
-  <meta name="description" content="Explore Islamic Activities of JUMJ Pharma Family: Quran, Islamic lectures, reminders and brotherhood.">
+  <meta name="description" content="Explore Islamic Activities of JUMJ Pharma Family.">
   <title>Islamic Activities | JUMJ Pharma Family</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
-
 <body>
 
 <header class="site-header">
@@ -19,7 +18,15 @@
       <div class="logo">JUMJ</div>
       <span>JUMJ Pharma Family</span>
     </a>
-    <a class="btn" href="index.html">← Home</a>
+
+    <a class="btn" href="index.html" data-i="home">← Home</a>
+
+    <select class="language" id="language" aria-label="Select language">
+      <option value="en">English</option>
+      <option value="om">Afaan Oromoo</option>
+      <option value="am">አማርኛ</option>
+      <option value="ar">العربية</option>
+    </select>
   </div>
 </header>
 
@@ -27,9 +34,9 @@
 
 <section class="hero">
   <div class="hero-content container">
-    <div class="eyebrow">Faith and Spiritual Growth</div>
-    <h1>Islamic Activities</h1>
-    <p>
+    <div class="eyebrow" data-i="islamicEyebrow">Faith and Spiritual Growth</div>
+    <h1 data-i="islamicTitle">Islamic Activities</h1>
+    <p data-i="islamicHeroText">
       Strengthening faith, increasing Islamic knowledge,
       nurturing good character and growing together in brotherhood.
     </p>
@@ -40,9 +47,9 @@
   <div class="container">
 
     <div class="section-heading">
-      <small>Our Spiritual Journey</small>
-      <h2>Faith, Knowledge and Brotherhood</h2>
-      <p>
+      <small data-i="islamicJourney">Our Spiritual Journey</small>
+      <h2 data-i="islamicMainHeading">Faith, Knowledge and Brotherhood</h2>
+      <p data-i="islamicIntro">
         Islamic activities are an important part of JUMJ Pharma Family.
         They create opportunities for members to learn about Islam,
         strengthen their relationship with Allah, improve their character
@@ -52,9 +59,9 @@
 
     <div class="subsection">
       <div class="section-heading">
-        <small>01 · The Words of Allah</small>
-        <h2>📖 Quran & Reflection</h2>
-        <p>
+        <small data-i="quranLabel">01 · The Words of Allah</small>
+        <h2 data-i="quranHeading">📖 Quran & Reflection</h2>
+        <p data-i="quranIntro">
           The Quran is a source of guidance, wisdom and spiritual strength.
           Through recitation, reflection and learning, we encourage one
           another to understand its teachings and apply them in daily life.
@@ -64,8 +71,8 @@
       <div class="card-grid">
         <article class="card">
           <div class="symbol">📖</div>
-          <h3>Quran Recitation</h3>
-          <p>
+          <h3 data-i="quranRecitation">Quran Recitation</h3>
+          <p data-i="quranRecitationText">
             Encouraging regular Quran reading, proper recitation
             and sharing the beauty of the Quran.
           </p>
@@ -73,8 +80,8 @@
 
         <article class="card">
           <div class="symbol">💭</div>
-          <h3>Reflection and Understanding</h3>
-          <p>
+          <h3 data-i="quranReflection">Reflection and Understanding</h3>
+          <p data-i="quranReflectionText">
             Reflecting on Quranic meanings and lessons that
             guide our faith, decisions and behaviour.
           </p>
@@ -82,8 +89,8 @@
 
         <article class="card">
           <div class="symbol">🌱</div>
-          <h3>Learning and Practice</h3>
-          <p>
+          <h3 data-i="quranPractice">Learning and Practice</h3>
+          <p data-i="quranPracticeText">
             Learning beneficial teachings and encouraging
             their application in everyday life.
           </p>
@@ -93,9 +100,9 @@
 
     <div class="subsection">
       <div class="section-heading">
-        <small>02 · Learning Islam</small>
-        <h2>🕌 Islamic Lectures</h2>
-        <p>
+        <small data-i="lectureLabel">02 · Learning Islam</small>
+        <h2 data-i="lectureHeading">🕌 Islamic Lectures</h2>
+        <p data-i="lectureIntro">
           Islamic lectures and educational discussions help us
           increase our knowledge, strengthen our understanding
           and develop good Muslim character.
@@ -105,8 +112,8 @@
       <div class="card-grid">
         <article class="card">
           <div class="symbol">🎙️</div>
-          <h3>Islamic Talks</h3>
-          <p>
+          <h3 data-i="islamicTalks">Islamic Talks</h3>
+          <p data-i="islamicTalksText">
             Organizing beneficial talks on Islamic beliefs,
             worship, daily life and personal development.
           </p>
@@ -114,8 +121,8 @@
 
         <article class="card">
           <div class="symbol">📚</div>
-          <h3>Islamic Lessons</h3>
-          <p>
+          <h3 data-i="islamicLessons">Islamic Lessons</h3>
+          <p data-i="islamicLessonsText">
             Learning from the Quran, authentic Sunnah
             and reliable Islamic educational materials.
           </p>
@@ -123,8 +130,8 @@
 
         <article class="card">
           <div class="symbol">💬</div>
-          <h3>Knowledge Discussions</h3>
-          <p>
+          <h3 data-i="knowledgeDiscussions">Knowledge Discussions</h3>
+          <p data-i="knowledgeDiscussionsText">
             Creating opportunities to discuss beneficial
             knowledge, ask questions and learn together.
           </p>
@@ -134,9 +141,9 @@
 
     <div class="subsection">
       <div class="section-heading">
-        <small>03 · Growing Together</small>
-        <h2>💚 Reminders & Brotherhood</h2>
-        <p>
+        <small data-i="brotherhoodLabel">03 · Growing Together</small>
+        <h2 data-i="brotherhoodHeading">💚 Reminders & Brotherhood</h2>
+        <p data-i="brotherhoodIntro">
           Small reminders can strengthen faith and encourage good deeds.
           Brotherhood helps us remain connected, care for one another
           and face university life with mutual support.
@@ -146,8 +153,8 @@
       <div class="card-grid">
         <article class="card">
           <div class="symbol">🌙</div>
-          <h3>Islamic Reminders</h3>
-          <p>
+          <h3 data-i="islamicReminders">Islamic Reminders</h3>
+          <p data-i="islamicRemindersText">
             Sharing short beneficial reminders about faith,
             patience, gratitude, prayer and good character.
           </p>
@@ -155,8 +162,8 @@
 
         <article class="card">
           <div class="symbol">🤝</div>
-          <h3>Brotherhood and Support</h3>
-          <p>
+          <h3 data-i="brotherhoodSupport">Brotherhood and Support</h3>
+          <p data-i="brotherhoodSupportText">
             Building sincere relationships through kindness,
             respect, cooperation and helping one another.
           </p>
@@ -164,8 +171,8 @@
 
         <article class="card">
           <div class="symbol">❤️</div>
-          <h3>Good Character and Service</h3>
-          <p>
+          <h3 data-i="goodCharacter">Good Character and Service</h3>
+          <p data-i="goodCharacterText">
             Encouraging honesty, compassion, humility
             and beneficial service to the community.
           </p>
@@ -175,9 +182,9 @@
 
     <div class="subsection">
       <div class="section-heading">
-        <small>Our Shared Commitment</small>
-        <h2>Growing Together in Faith</h2>
-        <p>
+        <small data-i="sharedCommitment">Our Shared Commitment</small>
+        <h2 data-i="growingFaith">Growing Together in Faith</h2>
+        <p data-i="growingFaithText">
           We believe that Islamic learning is a continuous journey.
           Through Quran reflection, beneficial lectures, sincere reminders
           and brotherhood, we strive to become better Muslims,
@@ -187,8 +194,12 @@
     </div>
 
     <div class="hero-buttons">
-      <a class="btn" href="index.html">Return to Homepage</a>
-      <a class="btn secondary" href="about.html">About Our Family</a>
+      <a class="btn" href="index.html" data-i="returnHome">
+        Return to Homepage
+      </a>
+      <a class="btn secondary" href="about.html" data-i="aboutFamily">
+        About Our Family
+      </a>
     </div>
 
   </div>
@@ -198,7 +209,7 @@
 
 <footer class="site-footer">
   <p><strong>JUMJ Pharma Family</strong></p>
-  <p>Faith · Knowledge · Brotherhood · Excellence</p>
+  <p data-i="footer">Faith · Knowledge · Brotherhood · Excellence</p>
   <p>© <span id="year"></span> JUMJ Pharma Family.</p>
 </footer>
 
