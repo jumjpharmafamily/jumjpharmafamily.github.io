@@ -4,152 +4,233 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>First Year - Second Semester | JUMJ Pharma Family</title>
-  <link rel="stylesheet" href="style.css">
+  <title>First Year Second Semester | JUMJ Pharma Family</title>
+
   <style>
-    .semester-page {
-      max-width: 1000px;
-      margin: auto;
-      padding: 35px 18px 60px;
+    * {
+      box-sizing: border-box;
     }
-    .semester-heading {
+
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background: #0b0b18;
+      color: #ffffff;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 30px auto;
+    }
+
+    header {
       text-align: center;
-      margin-bottom: 30px;
+      padding: 30px 15px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #171735, #30205a);
+      border: 1px solid #8187ff;
     }
-    .course-table-wrap {
-      overflow-x: auto;
+
+    h1 {
+      color: #65eee4;
+      font-size: 30px;
+    }
+
+    .intro {
+      color: #d5d5ed;
+      line-height: 1.7;
+    }
+
+    .card {
+      margin-top: 25px;
+      padding: 22px;
+      border-radius: 15px;
+      background: #15152a;
+      border: 1px solid #45456b;
+    }
+
+    .card h2 {
+      color: #ff55c8;
+    }
+
+    .card p {
+      color: #d5d5ed;
+      line-height: 1.7;
+    }
+
+    .course {
+      margin-top: 18px;
+      padding: 18px;
       border-radius: 12px;
+      background: #20203b;
+      border: 1px solid #45456b;
+      transition: transform 0.3s ease, border-color 0.3s ease;
     }
-    .course-table {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 520px;
+
+    .course:hover {
+      transform: translateY(-3px);
+      border-color: #65eee4;
     }
-    .course-table th,
-    .course-table td {
-      padding: 13px 12px;
-      text-align: left;
-      border-bottom: 1px solid rgba(128,128,128,.25);
+
+    .course h3 {
+      color: #65eee4;
+      margin-top: 0;
     }
-    .course-table th {
-      background: rgba(16,130,95,.15);
+
+    .course p {
+      margin-bottom: 8px;
     }
-    .course-table tr:last-child td {
+
+    .button {
+      display: inline-block;
+      margin: 12px 6px 0 0;
+      padding: 12px 18px;
+      border-radius: 9px;
+      background: #8187ff;
+      color: #0b0b18;
       font-weight: bold;
+      text-decoration: none;
     }
-    .semester-actions {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 28px;
+
+    .button:hover {
+      background: #65eee4;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #aaaac5;
+      font-size: 14px;
+    }
+
+    @media (max-width: 500px) {
+      body {
+        padding: 12px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+
+      .card {
+        padding: 16px;
+      }
     }
   </style>
 </head>
+
 <body>
+<main class="container">
 
-<header class="header">
-  <div class="container">
-    <a href="index.html" class="logo">JUMJ Pharma Family</a>
-    <nav class="nav">
-      <a href="index.html">Home</a>
-      <a href="pharmacy.html">Pharmacy Education</a>
-    </nav>
-  </div>
-</header>
+  <header>
+    <h1>📚 First Year — Second Semester</h1>
+    <p class="intro">
+      JUMJ Pharma Family | Pharmacy Education<br>
+      Understand your courses and prepare confidently for exams.
+    </p>
+  </header>
 
-<main class="semester-page">
-  <div class="semester-heading">
-    <p>PHARMACY EDUCATION & LEARNING</p>
-    <h1>First Year – Second Semester</h1>
-    <p>Nationally Harmonized Bachelor of Pharmacy Curriculum</p>
-  </div>
+  <section class="card">
+    <h2>📖 Year I — Semester II Courses</h2>
 
-  <h2>Semester Courses</h2>
+    <p>
+      Explore the courses listed in the May 2021 Ethiopian
+      Bachelor of Pharmacy curriculum.
+    </p>
 
-  <div class="course-table-wrap">
-    <table class="course-table">
-      <thead>
-        <tr>
-          <th>No.</th>
-          <th>Course Name</th>
-          <th>Course Code</th>
-          <th>ECTS</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>1</td>
-          <td>Communicative English Skill II</td>
-          <td>FLEn1012</td>
-          <td>5</td>
-        </tr>
-        <tr>
-          <td>2</td>
-          <td>Introduction to Emerging Technologies</td>
-          <td>EmTe 1021</td>
-          <td>5</td>
-        </tr>
-        <tr>
-          <td>3</td>
-          <td>Social Anthropology</td>
-          <td>Anth 1012</td>
-          <td>5</td>
-        </tr>
-        <tr>
-          <td>4</td>
-          <td>Moral and Civic Education</td>
-          <td>McIe-1012</td>
-          <td>3</td>
-        </tr>
-        <tr>
-          <td>5</td>
-          <td>Human Anatomy and Histology</td>
-          <td>Anat1031</td>
-          <td>7</td>
-        </tr>
-        <tr>
-          <td>6</td>
-          <td>Human Physiology-I</td>
-          <td>Phyl1032</td>
-          <td>5</td>
-        </tr>
-        <tr>
-          <td>7</td>
-          <td>Organic Chemistry</td>
-          <td>Chem1041</td>
-          <td>5</td>
-        </tr>
-        <tr>
-          <td>8</td>
-          <td>Organic Chemistry Laboratory</td>
-          <td>Chem1042</td>
-          <td>2</td>
-        </tr>
-        <tr>
-          <td colspan="3">Semester Total</td>
-          <td>37</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
+    <div class="course">
+      <h3>1. Communicative English Skill II</h3>
+      <p><strong>Course Code:</strong> FLEn1012</p>
+      <p><strong>Credit:</strong> 5 ECTS</p>
+      <p>Build on English communication skills through academic reading, writing and speaking.</p>
+      <a class="button" href="#">Open Course →</a>
+    </div>
 
-  <div class="semester-actions">
-    <a href="first-year.html" class="btn">← Back to First Year</a>
-    <a href="second-year.html" class="btn">Explore Second Year →</a>
-  </div>
+    <div class="course">
+      <h3>2. Introduction to Emerging Technologies</h3>
+      <p><strong>Course Code:</strong> EmTe 1021</p>
+      <p><strong>Credit:</strong> 5 ECTS</p>
+      <p>Explore emerging technologies and their applications in modern society and professional fields.</p>
+      <a class="button" href="#">Open Course →</a>
+    </div>
+
+    <div class="course">
+      <h3>3. Social Anthropology</h3>
+      <p><strong>Course Code:</strong> Anth 1012</p>
+      <p><strong>Credit:</strong> 5 ECTS</p>
+      <p>Understand human societies, cultures, social relationships and community life.</p>
+      <a class="button" href="#">Open Course →</a>
+    </div>
+
+    <div class="course">
+      <h3>4. Moral and Civic Education</h3>
+      <p><strong>Course Code:</strong> McIe-1012</p>
+      <p><strong>Credit:</strong> 3 ECTS</p>
+      <p>Study ethical values, civic responsibilities, citizenship and good governance.</p>
+      <a class="button" href="#">Open Course →</a>
+    </div>
+
+    <div class="course">
+      <h3>5. Human Anatomy and Histology</h3>
+      <p><strong>Course Code:</strong> Anat1031</p>
+      <p><strong>Credit:</strong> 7 ECTS</p>
+      <p>Study the structure of the human body, organs, tissues and cells.</p>
+      <a class="button" href="#">Open Course →</a>
+    </div>
+
+    <div class="course">
+      <h3>6. Human Physiology-I</h3>
+      <p><strong>Course Code:</strong> Phyl1032</p>
+      <p><strong>Credit:</strong> 5 ECTS</p>
+      <p>Learn the normal functions of the human body and its major organ systems.</p>
+      <a class="button" href="#">Open Course →</a>
+    </div>
+
+    <div class="course">
+      <h3>7. Organic Chemistry</h3>
+      <p><strong>Course Code:</strong> Chem1041</p>
+      <p><strong>Credit:</strong> 5 ECTS</p>
+      <p>Understand the structures, properties and reactions of organic compounds.</p>
+      <a class="button" href="#">Open Course →</a>
+    </div>
+
+    <div class="course">
+      <h3>8. Organic Chemistry Laboratory</h3>
+      <p><strong>Course Code:</strong> Chem1042</p>
+      <p><strong>Credit:</strong> 2 ECTS</p>
+      <p>Practice laboratory techniques used in organic chemistry experiments.</p>
+      <a class="button" href="#">Open Course →</a>
+    </div>
+
+    <p><strong>Total: 37 ECTS</strong></p>
+
+    <p>
+      <em>
+        Based on the national May 2021 curriculum.
+        Actual course offerings may vary by university.
+      </em>
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>🎯 Learning Resources</h2>
+    <ul>
+      <li>Lecture notes and PDF documents</li>
+      <li>PowerPoint presentations</li>
+      <li>Simple, easy-to-review summaries</li>
+      <li>Exam-focused multiple-choice questions</li>
+      <li>Practice exercises with explanations</li>
+    </ul>
+  </section>
+
+  <a class="button" href="first-year.html">⬅ Back to First Year</a>
+  <a class="button" href="second-year.html">Explore Second Year ➡</a>
+
+  <footer>
+    <p>© 2026 JUMJ Pharma Family | Pharmacy Education 💊</p>
+  </footer>
+
 </main>
-
-<footer class="footer">
-  <div class="container">
-    <p>© <span id="year"></span> JUMJ Pharma Family. All rights reserved.</p>
-  </div>
-</footer>
-
-<script src="script.js"></script>
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-
 </body>
 </html>
