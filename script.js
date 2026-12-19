@@ -228,68 +228,121 @@ const translations = {
   }
 };
 
-const languageSelect = document.getElementById("language");
-const menuButton = document.getElementById("menuBtn");
-const navigation = document.getElementById("navigation");
-const yearElement = document.getElementById("year");
 
-function applyLanguage(language) {
-  const selected = translations[language] ? language : "en";
-  const dictionary = translations[selected];
+function initLanguageSystem() {
+  const languageSelect = document.querySelector(
+    "#language, [data-language-select]"
+  );
 
-  document.documentElement.lang = selected;
-  document.documentElement.dir = selected === "ar" ? "rtl" : "ltr";
+  const menuButton = document.getElementById("menuBtn");
+  const navigation = document.getElementById("navigation");
+  const yearElement = document.getElementById("year");
 
-  document.querySelectorAll("[data-i]").forEach(element => {
-    const key = element.getAttribute("data-i");
-    if (dictionary[key]) {
-      element.textContent = dictionary[key];
-    } else if (translations.en[key]) {
-      element.textContent = translations.en[key];
+  function applyLanguage(language) {
+    const selected = translations[language] ? language : "en";
+    const dictionary = translations[selected];
+
+    document.documentElement.lang = selected;
+    document.documentElement.dir =
+      selected === "ar" ? "rtl" : "ltr";
+
+    // Translate normal text
+    document.querySelectorAll("[data-i]").forEach(element => {
+      const key = element.getAttribute("data-i");
+
+      if (Object.prototype.hasOwnProperty.call(dictionary, key)) {
+        element.textContent = dictionary[key];
+      } else if (
+        Object.prototype.hasOwnProperty.call(translations.en, key)
+      ) {
+        element.textContent = translations.en[key];
+      }
+    });
+
+    // Translate placeholders
+    document.querySelectorAll("[data-i-placeholder]").forEach(element => {
+      const key = element.getAttribute("data-i-placeholder");
+      const value = dictionary[key] ?? translations.en[key];
+
+      if (value !== undefined) {
+        element.setAttribute("placeholder", value);
+      }
+    });
+
+    // Translate title attributes
+    document.querySelectorAll("[data-i-title]").forEach(element => {
+      const key = element.getAttribute("data-i-title");
+      const value = dictionary[key] ?? translations.en[key];
+
+      if (value !== undefined) {
+        element.setAttribute("title", value);
+      }
+    });
+
+    // Translate accessibility labels
+    document.querySelectorAll("[data-i-aria-label]").forEach(element => {
+      const key = element.getAttribute("data-i-aria-label");
+      const value = dictionary[key] ?? translations.en[key];
+
+      if (value !== undefined) {
+        element.setAttribute("aria-label", value);
+      }
+    });
+
+    if (languageSelect) {
+      languageSelect.value = selected;
     }
-  });
+
+    try {
+      localStorage.setItem("jumj-language", selected);
+    } catch (error) {
+      // Continue if browser storage is unavailable.
+    }
+  }
 
   if (languageSelect) {
-    languageSelect.value = selected;
+    languageSelect.addEventListener("change", event => {
+      applyLanguage(event.target.value);
+    });
   }
+
+  // Mobile navigation
+  if (menuButton && navigation) {
+    menuButton.addEventListener("click", () => {
+      const isOpen = navigation.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    navigation.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navigation.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+
+  // Current year
+  if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+  }
+
+  // Restore saved language
+  let savedLanguage = "en";
 
   try {
-    localStorage.setItem("jumj-language", selected);
+    savedLanguage = localStorage.getItem("jumj-language") || "en";
   } catch (error) {
-    // Language selection still works if storage is unavailable.
+    savedLanguage = "en";
   }
+
+  applyLanguage(savedLanguage);
+
+  // Make language function available for page updates
+  window.applyJumjLanguage = applyLanguage;
 }
 
-if (languageSelect) {
-  languageSelect.addEventListener("change", event => {
-    applyLanguage(event.target.value);
-  });
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initLanguageSystem);
+} else {
+  initLanguageSystem();
 }
-
-if (menuButton && navigation) {
-  menuButton.addEventListener("click", () => {
-    const isOpen = navigation.classList.toggle("open");
-    menuButton.setAttribute("aria-expanded", String(isOpen));
-  });
-
-  navigation.querySelectorAll("a").forEach(link => {
-    link.addEventListener("click", () => {
-      navigation.classList.remove("open");
-      menuButton.setAttribute("aria-expanded", "false");
-    });
-  });
-}
-
-if (yearElement) {
-  yearElement.textContent = new Date().getFullYear();
-}
-
-let savedLanguage = "en";
-
-try {
-  savedLanguage = localStorage.getItem("jumj-language") || "en";
-} catch (error) {
-  savedLanguage = "en";
-}
-
-applyLanguage(savedLanguage);
