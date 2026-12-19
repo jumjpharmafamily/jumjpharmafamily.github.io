@@ -4,162 +4,225 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>First Year - First Semester | JUMJ Pharma Family</title>
-  <link rel="stylesheet" href="style.css">
+  <title>First Year First Semester | JUMJ Pharma Family</title>
+
   <style>
-    .semester-page {
-      max-width: 1000px;
-      margin: auto;
-      padding: 35px 18px 60px;
+    * {
+      box-sizing: border-box;
     }
-    .semester-heading {
+
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background: #0b0b18;
+      color: #ffffff;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 30px auto;
+    }
+
+    header {
       text-align: center;
-      margin-bottom: 30px;
+      padding: 30px 15px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #171735, #30205a);
+      border: 1px solid #8187ff;
     }
-    .semester-heading h1 {
-      margin-bottom: 10px;
+
+    h1 {
+      color: #65eee4;
+      font-size: 30px;
     }
-    .course-table-wrap {
-      overflow-x: auto;
+
+    .intro {
+      color: #d5d5ed;
+      line-height: 1.7;
+    }
+
+    .card {
+      margin-top: 25px;
+      padding: 22px;
+      border-radius: 15px;
+      background: #15152a;
+      border: 1px solid #45456b;
+    }
+
+    .card h2 {
+      color: #ff55c8;
+    }
+
+    .card p {
+      color: #d5d5ed;
+      line-height: 1.7;
+    }
+
+    .course {
+      margin-top: 18px;
+      padding: 18px;
       border-radius: 12px;
+      background: #20203b;
+      border: 1px solid #45456b;
+      transition: transform 0.3s ease, border-color 0.3s ease;
     }
-    .course-table {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 520px;
+
+    .course:hover {
+      transform: translateY(-3px);
+      border-color: #65eee4;
     }
-    .course-table th,
-    .course-table td {
-      padding: 13px 12px;
-      text-align: left;
-      border-bottom: 1px solid rgba(128,128,128,.25);
+
+    .course h3 {
+      color: #65eee4;
+      margin-top: 0;
     }
-    .course-table th {
-      background: rgba(16, 130, 95, .15);
+
+    .course p {
+      margin-bottom: 8px;
     }
-    .course-table tr:last-child td {
+
+    .button {
+      display: inline-block;
+      margin: 12px 6px 0 0;
+      padding: 12px 18px;
+      border-radius: 9px;
+      background: #8187ff;
+      color: #0b0b18;
       font-weight: bold;
+      text-decoration: none;
     }
-    .semester-actions {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 28px;
+
+    .button:hover {
+      background: #65eee4;
     }
-    .curriculum-note {
-      margin-top: 22px;
-      padding: 15px;
-      border-left: 4px solid #b89a35;
-      background: rgba(184,154,53,.09);
-      border-radius: 8px;
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #aaaac5;
+      font-size: 14px;
+    }
+
+    @media (max-width: 500px) {
+      body {
+        padding: 12px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+
+      .card {
+        padding: 16px;
+      }
     }
   </style>
 </head>
+
 <body>
+<main class="container">
 
-<header class="header">
-  <div class="container">
-    <a href="index.html" class="logo">JUMJ Pharma Family</a>
-    <nav class="nav">
-      <a href="index.html">Home</a>
-      <a href="pharmacy.html">Pharmacy Education</a>
-    </nav>
-  </div>
-</header>
+  <header>
+    <h1>📚 First Year — First Semester</h1>
+    <p class="intro">
+      JUMJ Pharma Family | Pharmacy Education<br>
+      Understand your courses and prepare confidently for exams.
+    </p>
+  </header>
 
-<main class="semester-page">
-  <div class="semester-heading">
-    <p>PHARMACY EDUCATION & LEARNING</p>
-    <h1>First Year – First Semester</h1>
-    <p>Nationally Harmonized Bachelor of Pharmacy Curriculum</p>
-  </div>
+  <section class="card">
+    <h2>📖 Year I — Semester I Courses</h2>
 
-  <h2>Semester Courses</h2>
+    <p>
+      Explore the courses listed in the May 2021 Ethiopian
+      Bachelor of Pharmacy curriculum.
+    </p>
 
-  <div class="course-table-wrap">
-    <table class="course-table">
-      <thead>
-        <tr>
-          <th>No.</th>
-          <th>Course Name</th>
-          <th>Course Code</th>
-          <th>ECTS</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>1</td>
-          <td>Communicative English Skill I</td>
-          <td>FLEn1011</td>
-          <td>5</td>
-        </tr>
-        <tr>
-          <td>2</td>
-          <td>General Psychology</td>
-          <td>Psch 1011</td>
-          <td>5</td>
-        </tr>
-        <tr>
-          <td>3</td>
-          <td>Critical Thinking</td>
-          <td>LoCT 1011</td>
-          <td>5</td>
-        </tr>
-        <tr>
-          <td>4</td>
-          <td>Geography of Ethiopia & the Horn</td>
-          <td>GeES1011</td>
-          <td>5</td>
-        </tr>
-        <tr>
-          <td>5</td>
-          <td>Math for Natural Sciences</td>
-          <td>Math 1011</td>
-          <td>5</td>
-        </tr>
-        <tr>
-          <td>6</td>
-          <td>General Physics</td>
-          <td>Phyc-1011</td>
-          <td>5</td>
-        </tr>
-        <tr>
-          <td>7</td>
-          <td>Physical Fitness</td>
-          <td>SpSc 1011</td>
-          <td>NC</td>
-        </tr>
-        <tr>
-          <td colspan="3">Semester Total (excluding non-credit course)</td>
-          <td>30</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
+    <div class="course">
+      <h3>1. Communicative English Skill I</h3>
+      <p><strong>Course Code:</strong> FLEn1011</p>
+      <p><strong>Credit:</strong> 5 ECTS</p>
+      <p>Develop English communication, academic writing, reading and speaking skills.</p>
+      <a class="button" href="#">Open Course →</a>
+    </div>
 
-  <div class="curriculum-note">
-    <strong>Curriculum Note:</strong>
-    Physical Fitness is listed as a non-credit (NC) course in the curriculum.
-    The semester total is 30 ECTS, excluding this course.
-  </div>
+    <div class="course">
+      <h3>2. General Psychology</h3>
+      <p><strong>Course Code:</strong> Psch 1011</p>
+      <p><strong>Credit:</strong> 5 ECTS</p>
+      <p>Understand human behavior, mental processes, emotions and learning.</p>
+      <a class="button" href="#">Open Course →</a>
+    </div>
 
-  <div class="semester-actions">
-    <a href="first-year.html" class="btn">← Back to First Year</a>
-    <a href="first-year-second-semester.html" class="btn">Second Semester →</a>
-  </div>
+    <div class="course">
+      <h3>3. Critical Thinking</h3>
+      <p><strong>Course Code:</strong> LoCT 1011</p>
+      <p><strong>Credit:</strong> 5 ECTS</p>
+      <p>Develop logical reasoning, problem-solving and decision-making skills.</p>
+      <a class="button" href="#">Open Course →</a>
+    </div>
+
+    <div class="course">
+      <h3>4. Geography of Ethiopia & the Horn</h3>
+      <p><strong>Course Code:</strong> GeES1011</p>
+      <p><strong>Credit:</strong> 5 ECTS</p>
+      <p>Explore the physical environment, population, resources and geography of Ethiopia and the Horn of Africa.</p>
+      <a class="button" href="#">Open Course →</a>
+    </div>
+
+    <div class="course">
+      <h3>5. Math for Natural Sciences</h3>
+      <p><strong>Course Code:</strong> Math 1011</p>
+      <p><strong>Credit:</strong> 5 ECTS</p>
+      <p>Study mathematical concepts and calculations used in natural sciences.</p>
+      <a class="button" href="#">Open Course →</a>
+    </div>
+
+    <div class="course">
+      <h3>6. General Physics</h3>
+      <p><strong>Course Code:</strong> Phyc-1011</p>
+      <p><strong>Credit:</strong> 5 ECTS</p>
+      <p>Learn fundamental principles of physics and their applications in science.</p>
+      <a class="button" href="#">Open Course →</a>
+    </div>
+
+    <div class="course">
+      <h3>7. Physical Fitness</h3>
+      <p><strong>Course Code:</strong> SpSc 1011</p>
+      <p><strong>Credit:</strong> NC (Non-credit)</p>
+      <p>Develop physical fitness, healthy habits and an active lifestyle.</p>
+      <a class="button" href="#">Open Course →</a>
+    </div>
+
+    <p><strong>Total: 30 ECTS (excluding Physical Fitness)</strong></p>
+
+    <p>
+      <em>
+        Based on the national May 2021 curriculum.
+        Actual course offerings may vary by university.
+      </em>
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>🎯 Learning Resources</h2>
+    <ul>
+      <li>Lecture notes and PDF documents</li>
+      <li>PowerPoint presentations</li>
+      <li>Simple, easy-to-review summaries</li>
+      <li>Exam-focused multiple-choice questions</li>
+      <li>Practice exercises with explanations</li>
+    </ul>
+  </section>
+
+  <a class="button" href="first-year.html">⬅ Back to First Year</a>
+  <a class="button" href="first-year-second-semester.html">Next: Second Semester ➡</a>
+
+  <footer>
+    <p>© 2026 JUMJ Pharma Family | Pharmacy Education 💊</p>
+  </footer>
+
 </main>
-
-<footer class="footer">
-  <div class="container">
-    <p>© <span id="year"></span> JUMJ Pharma Family. All rights reserved.</p>
-  </div>
-</footer>
-
-<script src="script.js"></script>
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-
 </body>
 </html>
