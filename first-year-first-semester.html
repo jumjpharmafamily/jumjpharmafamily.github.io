@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First Year - First Semester | JUMJ Pharma Family</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .semester-page {
+      max-width: 1000px;
+      margin: auto;
+      padding: 35px 18px 60px;
+    }
+    .semester-heading {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .semester-heading h1 {
+      margin-bottom: 10px;
+    }
+    .course-table-wrap {
+      overflow-x: auto;
+      border-radius: 12px;
+    }
+    .course-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 520px;
+    }
+    .course-table th,
+    .course-table td {
+      padding: 13px 12px;
+      text-align: left;
+      border-bottom: 1px solid rgba(128,128,128,.25);
+    }
+    .course-table th {
+      background: rgba(16, 130, 95, .15);
+    }
+    .course-table tr:last-child td {
+      font-weight: bold;
+    }
+    .semester-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .curriculum-note {
+      margin-top: 22px;
+      padding: 15px;
+      border-left: 4px solid #b89a35;
+      background: rgba(184,154,53,.09);
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo">JUMJ Pharma Family</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="pharmacy.html">Pharmacy Education</a>
+    </nav>
+  </div>
+</header>
+
+<main class="semester-page">
+  <div class="semester-heading">
+    <p>PHARMACY EDUCATION & LEARNING</p>
+    <h1>First Year – First Semester</h1>
+    <p>Nationally Harmonized Bachelor of Pharmacy Curriculum</p>
+  </div>
+
+  <h2>Semester Courses</h2>
+
+  <div class="course-table-wrap">
+    <table class="course-table">
+      <thead>
+        <tr>
+          <th>No.</th>
+          <th>Course Name</th>
+          <th>Course Code</th>
+          <th>ECTS</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Communicative English Skill I</td>
+          <td>FLEn1011</td>
+          <td>5</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>General Psychology</td>
+          <td>Psch 1011</td>
+          <td>5</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Critical Thinking</td>
+          <td>LoCT 1011</td>
+          <td>5</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>Geography of Ethiopia & the Horn</td>
+          <td>GeES1011</td>
+          <td>5</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>Math for Natural Sciences</td>
+          <td>Math 1011</td>
+          <td>5</td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td>General Physics</td>
+          <td>Phyc-1011</td>
+          <td>5</td>
+        </tr>
+        <tr>
+          <td>7</td>
+          <td>Physical Fitness</td>
+          <td>SpSc 1011</td>
+          <td>NC</td>
+        </tr>
+        <tr>
+          <td colspan="3">Semester Total (excluding non-credit course)</td>
+          <td>30</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="curriculum-note">
+    <strong>Curriculum Note:</strong>
+    Physical Fitness is listed as a non-credit (NC) course in the curriculum.
+    The semester total is 30 ECTS, excluding this course.
+  </div>
+
+  <div class="semester-actions">
+    <a href="first-year.html" class="btn">← Back to First Year</a>
+    <a href="first-year-second-semester.html" class="btn">Second Semester →</a>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>© <span id="year"></span> JUMJ Pharma Family. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
