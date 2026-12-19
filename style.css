@@ -75,18 +75,17 @@ select {
 }
 
 .logo {
-  width: 45px;
-  height: 45px;
+  width: 52px;
+  height: 52px;
   flex-shrink: 0;
+  display: block;
+  object-fit: cover;
+  object-position: center;
   border-radius: 50%;
-  background: linear-gradient(135deg,var(--green),var(--purple));
-  display: grid;
-  place-items: center;
-  color: white;
-  font-weight: 900;
+  background: white;
   border: 2px solid var(--gold);
+  padding: 2px;
 }
-
 .navigation {
   display: flex;
   align-items: center;
