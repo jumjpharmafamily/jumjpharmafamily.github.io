@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Microbiology, Immunology and Parasitology learning center for JUMJ Pharma Family.">
+  <title>Microbiology, Immunology and Parasitology | JUMJ Pharma Family</title>
+
+  <style>
+    :root {
+      --background: #0b0b18;
+      --card: #17172b;
+      --border: #343454;
+      --pink: #ff55c8;
+      --blue: #8187ff;
+      --cyan: #65eee4;
+      --text: #f4f4ff;
+      --muted: #b9bad0;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { text-decoration: none; }
+
+    header {
+      padding: 35px 18px;
+      text-align: center;
+      background: linear-gradient(135deg, #101025, #1d1640);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .back {
+      display: inline-block;
+      margin-bottom: 20px;
+      color: var(--cyan);
+      font-weight: bold;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 13px;
+      border: 1px solid var(--pink);
+      border-radius: 25px;
+      color: var(--pink);
+      font-size: 13px;
+    }
+
+    h1 {
+      margin: 16px 0 8px;
+      font-size: clamp(27px, 5vw, 42px);
+    }
+
+    header p {
+      max-width: 680px;
+      margin: 12px auto;
+      color: var(--muted);
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: 30px auto;
+    }
+
+    .welcome, .subject-card {
+      padding: 22px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+
+    .welcome { margin-bottom: 30px; }
+    .welcome h2 { color: var(--cyan); }
+
+    .section-title {
+      margin-top: 35px;
+      margin-bottom: 18px;
+    }
+
+    .section-title p { color: var(--muted); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+
+    .subject-card {
+      text-align: center;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .subject-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--cyan);
+    }
+
+    .icon { font-size: 48px; }
+
+    .subject-card h3 {
+      color: var(--cyan);
+      margin: 12px 0 8px;
+    }
+
+    .subject-card p {
+      color: var(--muted);
+      font-size: 14px;
+      min-height: 65px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 11px 18px;
+      text-align: center;
+      border-radius: 9px;
+      background: linear-gradient(90deg, var(--pink), var(--blue));
+      color: white;
+      font-weight: bold;
+    }
+
+    footer {
+      margin-top: 50px;
+      padding: 25px 15px;
+      text-align: center;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    footer a { color: var(--cyan); }
+
+    @media (max-width: 500px) {
+      .container { width: 94%; }
+      .welcome, .subject-card { padding: 17px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <a class="back" href="second-year-first-semester.html">
+    ← Back to Year II Semester I
+  </a>
+
+  <br>
+
+  <span class="badge">PHARMACY EDUCATION</span>
+
+  <h1>Microbiology, Immunology and Parasitology</h1>
+
+  <p>
+    Explore microorganisms, the human immune system,
+    parasites and their importance in infectious diseases
+    and pharmaceutical sciences.
+  </p>
+</header>
+
+<main class="container">
+
+  <section class="welcome">
+    <h2>🔬 Welcome to Your Learning Center</h2>
+
+    <p>
+      This course contains three related but separate
+      learning areas. Choose a subject below to access
+      its own reference materials, lecture materials
+      and previous examinations.
+    </p>
+
+    <p><strong>Course Code:</strong> Mbio2053</p>
+    <p><strong>Credit:</strong> 7 ECTS</p>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>🎓 Choose Your Subject</h2>
+      <p>
+        Each subject has its own dedicated learning materials.
+      </p>
+    </div>
+
+    <div class="grid">
+
+      <article class="subject-card">
+        <div class="icon">🦠</div>
+        <h3>Microbiology</h3>
+        <p>
+          Study bacteria, viruses, fungi and other
+          microorganisms, including their characteristics
+          and roles in disease.
+        </p>
+        <a class="button" href="microbiology.html">
+          Explore Microbiology →
+        </a>
+      </article>
+
+      <article class="subject-card">
+        <div class="icon">🛡️</div>
+        <h3>Immunology</h3>
+        <p>
+          Explore the immune system, immune responses,
+          antibodies, immunity and the body's defense
+          against infections.
+        </p>
+        <a class="button" href="immunology.html">
+          Explore Immunology →
+        </a>
+      </article>
+
+      <article class="subject-card">
+        <div class="icon">🪱</div>
+        <h3>Parasitology</h3>
+        <p>
+          Learn about parasites, their life cycles,
+          transmission, diseases and pharmaceutical
+          approaches to treatment.
+        </p>
+        <a class="button" href="parasitology.html">
+          Explore Parasitology →
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>JUMJ Pharma Family | Pharmacy Education 💊</p>
+  <p><a href="index.html">Visit JUMJ Pharma Family</a></p>
+</footer>
+
+</body>
+</html>
