@@ -88,7 +88,9 @@
       margin-bottom: 15px;
     }
 
-    .section-title p, .card p { color: var(--muted); }
+    .section-title p, .card p {
+      color: var(--muted);
+    }
 
     .grid {
       display: grid;
@@ -124,10 +126,33 @@
       background: linear-gradient(90deg, var(--pink), var(--blue));
       color: white;
       font-weight: bold;
+      transition: opacity 0.2s ease;
     }
 
     .button:hover {
       opacity: 0.9;
+    }
+
+    .resource-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+
+    .resource-actions .button {
+      flex: 1;
+      margin-top: 0;
+      min-width: 110px;
+      font-size: 14px;
+    }
+
+    .view-button {
+      background: linear-gradient(90deg, #087d72, #19a99b);
+    }
+
+    .download-button {
+      background: linear-gradient(90deg, var(--pink), var(--blue));
     }
 
     .notice {
@@ -155,26 +180,6 @@
       .container { width: 92%; }
       .grid { grid-template-columns: 1fr; }
     }
-.resource-actions {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-  margin-top: 12px;
-}
-
-.resource-actions .button {
-  flex: 1;
-  margin-top: 0;
-  min-width: 120px;
-}
-
-.view-button {
-  background: linear-gradient(90deg, #087d72, #19a99b);
-}
-
-.download-button {
-  background: linear-gradient(90deg, var(--pink), var(--blue));
-}
   </style>
 </head>
 
@@ -268,93 +273,226 @@
 
     <p style="color: var(--muted);">
       Biochemistry-I lecture presentations.
-      Select a presentation to open or download it.
+      Choose View to open online or Download to save
+      the original presentation to your device.
     </p>
 
     <div class="grid">
+
+      <!-- 1. INTRODUCTION -->
 
       <article class="card">
         <div class="icon">📊</div>
         <h3>Introduction to Biochemistry I</h3>
         <p>Introduction to the fundamental concepts of biochemistry.</p>
-        <a class="button" href="materials/biochemistry-1/lecture-materials/Introduction%20to%20Biochemistry1.pptx" target="_blank" rel="noopener">Open Presentation →</a>
+
+        <div class="resource-actions">
+          <a class="button view-button"
+             href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fjumjpharmafamily.github.io%2Fmaterials%2Fbiochemistry-1%2Flecture-materials%2FIntroduction%2520to%2520Biochemistry1.pptx"
+             target="_blank" rel="noopener">👁 View</a>
+
+          <a class="button download-button"
+             href="materials/biochemistry-1/lecture-materials/Introduction%20to%20Biochemistry1.pptx"
+             download>⬇ Download</a>
+        </div>
       </article>
+
+      <!-- 2. CARBOHYDRATES -->
 
       <article class="card">
         <div class="icon">📊</div>
         <h3>Carbohydrates</h3>
         <p>Study of carbohydrate structure and properties.</p>
-        <a class="button" href="materials/biochemistry-1/lecture-materials/CARBOHYDRATES%20PPT.pptx" target="_blank" rel="noopener">Open Presentation →</a>
+
+        <div class="resource-actions">
+          <a class="button view-button"
+             href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fjumjpharmafamily.github.io%2Fmaterials%2Fbiochemistry-1%2Flecture-materials%2FCARBOHYDRATES%2520PPT.pptx"
+             target="_blank" rel="noopener">👁 View</a>
+
+          <a class="button download-button"
+             href="materials/biochemistry-1/lecture-materials/CARBOHYDRATES%20PPT.pptx"
+             download>⬇ Download</a>
+        </div>
       </article>
+
+      <!-- 3. POLYSACCHARIDES -->
 
       <article class="card">
         <div class="icon">📊</div>
         <h3>Polysaccharides</h3>
         <p>Structure, classification and functions of polysaccharides.</p>
-        <a class="button" href="materials/biochemistry-1/lecture-materials/POLYSACCHARIDES.pptx" target="_blank" rel="noopener">Open Presentation →</a>
+
+        <div class="resource-actions">
+          <a class="button view-button"
+             href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fjumjpharmafamily.github.io%2Fmaterials%2Fbiochemistry-1%2Flecture-materials%2FPOLYSACCHARIDES.pptx"
+             target="_blank" rel="noopener">👁 View</a>
+
+          <a class="button download-button"
+             href="materials/biochemistry-1/lecture-materials/POLYSACCHARIDES.pptx"
+             download>⬇ Download</a>
+        </div>
       </article>
+
+      <!-- 4. GLYCOLYSIS -->
 
       <article class="card">
         <div class="icon">📊</div>
         <h3>Glycolysis</h3>
         <p>Biochemical pathway of glucose breakdown.</p>
-        <a class="button" href="materials/biochemistry-1/lecture-materials/Glycolysis.pptx" target="_blank" rel="noopener">Open Presentation →</a>
+
+        <div class="resource-actions">
+          <a class="button view-button"
+             href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fjumjpharmafamily.github.io%2Fmaterials%2Fbiochemistry-1%2Flecture-materials%2FGlycolysis.pptx"
+             target="_blank" rel="noopener">👁 View</a>
+
+          <a class="button download-button"
+             href="materials/biochemistry-1/lecture-materials/Glycolysis.pptx"
+             download>⬇ Download</a>
+        </div>
       </article>
+
+      <!-- 5. KREBS CYCLE -->
 
       <article class="card">
         <div class="icon">📊</div>
         <h3>Krebs Cycle</h3>
         <p>Citric acid cycle and cellular energy production.</p>
-        <a class="button" href="materials/biochemistry-1/lecture-materials/Krebs%20Cycle.pptx" target="_blank" rel="noopener">Open Presentation →</a>
+
+        <div class="resource-actions">
+          <a class="button view-button"
+             href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fjumjpharmafamily.github.io%2Fmaterials%2Fbiochemistry-1%2Flecture-materials%2FKrebs%2520Cycle.pptx"
+             target="_blank" rel="noopener">👁 View</a>
+
+          <a class="button download-button"
+             href="materials/biochemistry-1/lecture-materials/Krebs%20Cycle.pptx"
+             download>⬇ Download</a>
+        </div>
       </article>
+
+      <!-- 6. GLUCONEOGENESIS -->
 
       <article class="card">
         <div class="icon">📊</div>
         <h3>Gluconeogenesis</h3>
         <p>Formation of glucose from non-carbohydrate precursors.</p>
-        <a class="button" href="materials/biochemistry-1/lecture-materials/Gluconeogenesis.pptx" target="_blank" rel="noopener">Open Presentation →</a>
+
+        <div class="resource-actions">
+          <a class="button view-button"
+             href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fjumjpharmafamily.github.io%2Fmaterials%2Fbiochemistry-1%2Flecture-materials%2FGluconeogenesis.pptx"
+             target="_blank" rel="noopener">👁 View</a>
+
+          <a class="button download-button"
+             href="materials/biochemistry-1/lecture-materials/Gluconeogenesis.pptx"
+             download>⬇ Download</a>
+        </div>
       </article>
+
+      <!-- 7. GLYCOGEN METABOLISM -->
 
       <article class="card">
         <div class="icon">📊</div>
         <h3>Glycogen Metabolism</h3>
         <p>Glycogen synthesis and breakdown.</p>
-        <a class="button" href="materials/biochemistry-1/lecture-materials/GLYCOGEN%20METABOLISM.pptx" target="_blank" rel="noopener">Open Presentation →</a>
+
+        <div class="resource-actions">
+          <a class="button view-button"
+             href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fjumjpharmafamily.github.io%2Fmaterials%2Fbiochemistry-1%2Flecture-materials%2FGLYCOGEN%2520METABOLISM.pptx"
+             target="_blank" rel="noopener">👁 View</a>
+
+          <a class="button download-button"
+             href="materials/biochemistry-1/lecture-materials/GLYCOGEN%20METABOLISM.pptx"
+             download>⬇ Download</a>
+        </div>
       </article>
+
+      <!-- 8. PENTOSE PHOSPHATE PATHWAY -->
 
       <article class="card">
         <div class="icon">📊</div>
         <h3>Pentose Phosphate Pathway</h3>
         <p>Glucose metabolism through the pentose phosphate pathway.</p>
-        <a class="button" href="materials/biochemistry-1/lecture-materials/Pentose%20Phosphate%20Pathway.pptx" target="_blank" rel="noopener">Open Presentation →</a>
+
+        <div class="resource-actions">
+          <a class="button view-button"
+             href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fjumjpharmafamily.github.io%2Fmaterials%2Fbiochemistry-1%2Flecture-materials%2FPentose%2520Phosphate%2520Pathway.pptx"
+             target="_blank" rel="noopener">👁 View</a>
+
+          <a class="button download-button"
+             href="materials/biochemistry-1/lecture-materials/Pentose%20Phosphate%20Pathway.pptx"
+             download>⬇ Download</a>
+        </div>
       </article>
+
+      <!-- 9. CHO METABOLISM -->
 
       <article class="card">
         <div class="icon">📊</div>
         <h3>CHO Metabolism</h3>
         <p>Carbohydrate metabolism and energy pathways.</p>
-        <a class="button" href="materials/biochemistry-1/lecture-materials/CHO%20Metabolism.pptx" target="_blank" rel="noopener">Open Presentation →</a>
+
+        <div class="resource-actions">
+          <a class="button view-button"
+             href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fjumjpharmafamily.github.io%2Fmaterials%2Fbiochemistry-1%2Flecture-materials%2FCHO%2520Metabolism.pptx"
+             target="_blank" rel="noopener">👁 View</a>
+
+          <a class="button download-button"
+             href="materials/biochemistry-1/lecture-materials/CHO%20Metabolism.pptx"
+             download>⬇ Download</a>
+        </div>
       </article>
+
+      <!-- 10. LIPIDS -->
 
       <article class="card">
         <div class="icon">📊</div>
         <h3>Lipids</h3>
         <p>Structure, properties and biological functions of lipids.</p>
-        <a class="button" href="materials/biochemistry-1/lecture-materials/01.Lipids.pptx" target="_blank" rel="noopener">Open Presentation →</a>
+
+        <div class="resource-actions">
+          <a class="button view-button"
+             href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fjumjpharmafamily.github.io%2Fmaterials%2Fbiochemistry-1%2Flecture-materials%2F01.Lipids.pptx"
+             target="_blank" rel="noopener">👁 View</a>
+
+          <a class="button download-button"
+             href="materials/biochemistry-1/lecture-materials/01.Lipids.pptx"
+             download>⬇ Download</a>
+        </div>
       </article>
+
+      <!-- 11. BUFFERS -->
 
       <article class="card">
         <div class="icon">📊</div>
         <h3>Buffers</h3>
         <p>Buffer systems and their role in maintaining pH.</p>
-        <a class="button" href="materials/biochemistry-1/lecture-materials/Buffers!.pptx" target="_blank" rel="noopener">Open Presentation →</a>
+
+        <div class="resource-actions">
+          <a class="button view-button"
+             href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fjumjpharmafamily.github.io%2Fmaterials%2Fbiochemistry-1%2Flecture-materials%2FBuffers%21.pptx"
+             target="_blank" rel="noopener">👁 View</a>
+
+          <a class="button download-button"
+             href="materials/biochemistry-1/lecture-materials/Buffers!.pptx"
+             download>⬇ Download</a>
+        </div>
       </article>
+
+      <!-- 12. FAT-SOLUBLE VITAMINS -->
 
       <article class="card">
         <div class="icon">📊</div>
         <h3>Fat-Soluble Vitamins</h3>
         <p>Properties, functions and importance of fat-soluble vitamins.</p>
-        <a class="button" href="materials/biochemistry-1/lecture-materials/Fat%20Soluble%20Vitamins.pptx" target="_blank" rel="noopener">Open Presentation →</a>
+
+        <div class="resource-actions">
+          <a class="button view-button"
+             href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fjumjpharmafamily.github.io%2Fmaterials%2Fbiochemistry-1%2Flecture-materials%2FFat%2520Soluble%2520Vitamins.pptx"
+             target="_blank" rel="noopener">👁 View</a>
+
+          <a class="button download-button"
+             href="materials/biochemistry-1/lecture-materials/Fat%20Soluble%20Vitamins.pptx"
+             download>⬇ Download</a>
+        </div>
       </article>
 
     </div>
