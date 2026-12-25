@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Drug Information Service Clerkship learning resources for JUMJ Pharma Family students.">
+<title>Drug Information Service Clerkship | JUMJ Pharma Family</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --background: #0b0b18;
+    --card: #17172b;
+    --border: #343454;
+    --pink: #ff55c8;
+    --blue: #8187ff;
+    --cyan: #65eee4;
+    --text: #f4f4ff;
+    --muted: #b9bad0;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #101025, #1d1640);
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.back-link {
+    display: inline-block;
+    color: var(--cyan);
+    text-decoration: none;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.back-link:hover {
+    color: var(--pink);
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 1px solid var(--cyan);
+    border-radius: 20px;
+    color: var(--cyan);
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+header h1 {
+    font-size: 34px;
+    margin: 15px 0 10px;
+    background: linear-gradient(90deg, var(--cyan), var(--blue), var(--pink));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+header p {
+    color: var(--muted);
+    max-width: 700px;
+    margin: auto;
+}
+
+.container {
+    width: min(1100px, 92%);
+    margin: 30px auto;
+}
+
+.welcome,
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 22px;
+    margin-bottom: 25px;
+}
+
+.welcome h2,
+.section-title {
+    color: var(--cyan);
+    margin-top: 0;
+}
+
+.welcome p,
+.card p {
+    color: var(--muted);
+}
+
+.section-title {
+    border-left: 4px solid var(--pink);
+    padding-left: 12px;
+    margin: 35px 0 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--cyan);
+}
+
+.icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    color: var(--pink);
+    margin-top: 0;
+}
+
+.button {
+    display: inline-block;
+    background: linear-gradient(90deg, var(--blue), var(--pink));
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.button:hover {
+    opacity: 0.85;
+}
+
+.notice {
+    background: #101025;
+    border: 1px dashed var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+}
+
+footer a {
+    color: var(--cyan);
+    text-decoration: none;
+}
+
+@media (max-width: 500px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    header {
+        padding: 35px 15px;
+    }
+
+    .container {
+        width: 94%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="fifth-year-clerkship.html" class="back-link">← Back to Fifth Year – Attachment Clerkship</a>
+
+    <br>
+
+    <span class="badge">PHARMACY EDUCATION</span>
+
+    <h1>Drug Information Service Clerkship</h1>
+
+    <p>Developing skills in retrieving, evaluating and communicating reliable drug information for better patient care.</p>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <h2>Welcome to Drug Information Service Clerkship</h2>
+
+        <p>
+            This clerkship introduces students to the practical principles
+            of drug information services. Students develop skills in
+            identifying drug information needs, searching reliable
+            references, evaluating scientific evidence and providing
+            accurate, unbiased and evidence-based responses to
+            healthcare professionals and patients.
+        </p>
+
+        <p>
+            <strong>Course Code:</strong> Phar5272
+            <br>
+            <strong>Credit:</strong> 3 ECTS
+        </p>
+    </section>
+
+    <h2 class="section-title">Learning Resources</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="icon">📚</div>
+            <h3>Reference Materials</h3>
+            <p>
+                Drug information textbooks, clinical guidelines,
+                medicine databases and scientific references.
+            </p>
+            <a href="#references" class="button">Explore Materials</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">📝</div>
+            <h3>Lecture Materials</h3>
+            <p>
+                Lecture notes, drug information search techniques,
+                evidence evaluation and response preparation.
+            </p>
+            <a href="#lectures" class="button">Explore Lectures</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">📋</div>
+            <h3>Previous Exams</h3>
+            <p>
+                Practice questions, drug information scenarios
+                and examination preparation materials.
+            </p>
+            <a href="#exams" class="button">Explore Exams</a>
+        </div>
+
+    </div>
+
+    <h2 class="section-title" id="references">📚 Reference Materials</h2>
+
+    <div class="notice">
+        Drug information textbooks, medicine references,
+        clinical guidelines and supplementary reading materials
+        will be added here.
+    </div>
+
+    <h2 class="section-title" id="lectures">📝 Lecture Materials</h2>
+
+    <div class="notice">
+        Drug information service lecture notes, literature
+        searching techniques and evidence evaluation materials
+        will be added here.
+    </div>
+
+    <h2 class="section-title" id="exams">📋 Previous Exams</h2>
+
+    <div class="notice">
+        Practice questions, drug information case scenarios
+        and previous examination materials will be added here.
+    </div>
+
+</main>
+
+<footer>
+    <p>JUMJ Pharma Family | Pharmacy Education 💊</p>
+    <a href="index.html">Visit JUMJ Pharma Family</a>
+</footer>
+
+</body>
+</html>
