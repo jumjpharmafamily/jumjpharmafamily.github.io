@@ -2,420 +2,310 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Biostatistics learning materials for JUMJ Pharma Family students.">
-<title>Biostatistics | JUMJ Pharma Family</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Biostatistics learning resources for JUMJ Pharma Family students.">
+  <title>Biostatistics | JUMJ Pharma Family</title>
 
-<style>
-:root {
-  --background: #0b0b18;
-  --card: #17172b;
-  --border: #343454;
-  --pink: #ff55c8;
-  --blue: #8187ff;
-  --cyan: #65eee4;
-  --text: #f4f4ff;
-  --muted: #b9bad0;
-}
+  <style>
+    :root {
+      --background: #0b0b18;
+      --card: #17172b;
+      --border: #343454;
+      --pink: #ff55c8;
+      --blue: #8187ff;
+      --cyan: #65eee4;
+      --text: #f4f4ff;
+      --muted: #b9bad0;
+    }
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
-html {
-  scroll-behavior: smooth;
-}
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.6;
+    }
 
-body {
-  font-family: Arial, sans-serif;
-  background: var(--background);
-  color: var(--text);
-  line-height: 1.7;
-  padding: 20px;
-}
+    a { text-decoration: none; }
 
-.container {
-  width: 100%;
-  max-width: 1050px;
-  margin: auto;
-}
+    header {
+      padding: 35px 18px;
+      text-align: center;
+      background: linear-gradient(135deg, #101025, #1d1640);
+      border-bottom: 1px solid var(--border);
+    }
 
-header {
-  text-align: center;
-  padding: 35px 15px;
-}
+    .back {
+      display: inline-block;
+      margin-bottom: 20px;
+      color: var(--cyan);
+      font-weight: bold;
+    }
 
-.badge {
-  display: inline-block;
-  color: var(--cyan);
-  border: 1px solid var(--cyan);
-  border-radius: 30px;
-  padding: 6px 16px;
-  font-size: 13px;
-  margin-bottom: 18px;
-}
+    .badge {
+      display: inline-block;
+      padding: 6px 13px;
+      border: 1px solid var(--pink);
+      border-radius: 25px;
+      color: var(--pink);
+      font-size: 13px;
+    }
 
-h1 {
-  font-size: clamp(27px, 5vw, 42px);
-  line-height: 1.3;
-  margin-bottom: 12px;
-  background: linear-gradient(
-    90deg,
-    var(--pink),
-    var(--blue),
-    var(--cyan)
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
+    h1 {
+      margin: 16px 0 8px;
+      font-size: clamp(30px, 6vw, 46px);
+    }
 
-.subtitle {
-  color: var(--muted);
-  font-size: 15px;
-}
+    h1 span { color: var(--cyan); }
 
-.info {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  flex-wrap: wrap;
-  margin-top: 20px;
-}
+    header p {
+      max-width: 650px;
+      margin: 12px auto;
+      color: var(--muted);
+    }
 
-.info span {
-  background: var(--card);
-  border: 1px solid var(--border);
-  padding: 8px 15px;
-  border-radius: 10px;
-  color: var(--cyan);
-  font-size: 13px;
-}
+    .container {
+      width: min(1100px, 92%);
+      margin: 30px auto;
+    }
 
-.welcome {
-  background: linear-gradient(135deg, #17172b, #202044);
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  padding: 25px;
-  margin: 20px 0 30px;
-}
+    .welcome, .card {
+      padding: 20px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
 
-.welcome h2 {
-  color: var(--pink);
-  margin-bottom: 10px;
-}
+    .welcome { margin-bottom: 30px; }
+    .welcome h2, .card h3 { color: var(--cyan); }
 
-.welcome p {
-  color: var(--muted);
-  margin-bottom: 10px;
-}
+    .section-title {
+      margin-top: 35px;
+      margin-bottom: 15px;
+    }
 
-.section-title {
-  text-align: center;
-  margin: 35px 0 20px;
-  color: var(--cyan);
-  font-size: 24px;
-}
+    .section-title p, .card p {
+      color: var(--muted);
+    }
 
-.categories {
-  display: grid;
-  grid-template-columns: repeat(
-    auto-fit,
-    minmax(220px, 1fr)
-  );
-  gap: 18px;
-}
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
 
-.category {
-  display: block;
-  text-decoration: none;
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 25px 18px;
-  text-align: center;
-  transition: 0.3s;
-}
+    .card {
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
 
-.category:hover {
-  transform: translateY(-5px);
-  border-color: var(--cyan);
-  box-shadow: 0 8px 25px #65eee422;
-}
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--cyan);
+    }
 
-.category .symbol {
-  font-size: 32px;
-  margin-bottom: 10px;
-}
+    .icon { font-size: 32px; }
+    .card h3 { margin: 10px 0 5px; }
 
-.category h3 {
-  color: var(--pink);
-  margin-bottom: 8px;
-}
+    .card p {
+      flex-grow: 1;
+      font-size: 14px;
+    }
 
-.category p {
-  color: var(--muted);
-  font-size: 13px;
-}
+    .button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 14px;
+      text-align: center;
+      border-radius: 9px;
+      background: linear-gradient(90deg, var(--pink), var(--blue));
+      color: white;
+      font-weight: bold;
+      transition: opacity 0.2s ease;
+    }
 
-.material-section {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 25px;
-  margin: 25px 0;
-  scroll-margin-top: 20px;
-}
+    .button:hover {
+      opacity: 0.9;
+    }
 
-.material-section h2 {
-  color: var(--blue);
-  margin-bottom: 18px;
-}
+    .resource-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
 
-.material-grid {
-  display: grid;
-  grid-template-columns: repeat(
-    auto-fit,
-    minmax(240px, 1fr)
-  );
-  gap: 15px;
-}
+    .resource-actions .button {
+      flex: 1;
+      margin-top: 0;
+      min-width: 110px;
+      font-size: 14px;
+    }
 
-.resource-card {
-  background: #0b0b18;
-  border: 1px solid var(--border);
-  border-radius: 13px;
-  padding: 17px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 14px;
-  transition: 0.3s;
-}
+    .view-button {
+      background: linear-gradient(90deg, #087d72, #19a99b);
+    }
 
-.resource-card:hover {
-  border-color: var(--cyan);
-  transform: translateY(-3px);
-}
+    .download-button {
+      background: linear-gradient(90deg, var(--pink), var(--blue));
+    }
 
-.resource-name {
-  color: var(--text);
-  font-weight: bold;
-  font-size: 14px;
-  overflow-wrap: anywhere;
-}
+    .notice {
+      margin: 15px 0 25px;
+      padding: 17px;
+      border-left: 4px solid var(--pink);
+      border-radius: 10px;
+      background: #21182e;
+      color: var(--muted);
+    }
 
-.resource-type {
-  color: var(--muted);
-  font-size: 12px;
-  margin-top: 5px;
-}
+    .resource-section { margin-top: 35px; }
 
-.resource-actions {
-  display: flex;
-  gap: 9px;
-  flex-wrap: wrap;
-}
+    footer {
+      margin-top: 50px;
+      padding: 25px 15px;
+      text-align: center;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+    }
 
-.resource-actions a {
-  flex: 1;
-  min-width: 90px;
-  text-align: center;
-  text-decoration: none;
-  padding: 9px 12px;
-  border-radius: 8px;
-  font-size: 13px;
-  font-weight: bold;
-  transition: 0.3s;
-}
+    footer a { color: var(--cyan); }
 
-.view-button {
-  background: var(--blue);
-  color: white;
-}
-
-.download-button {
-  background: var(--cyan);
-  color: #0b0b18;
-}
-
-.resource-actions a:hover {
-  opacity: 0.82;
-  transform: translateY(-2px);
-}
-
-.empty {
-  color: var(--muted);
-  background: #0b0b18;
-  border: 1px dashed var(--border);
-  border-radius: 10px;
-  padding: 18px;
-  text-align: center;
-}
-
-.back {
-  display: inline-block;
-  margin: 15px 0 30px;
-  text-decoration: none;
-  color: var(--background);
-  background: var(--cyan);
-  padding: 10px 18px;
-  border-radius: 10px;
-  font-weight: bold;
-}
-
-footer {
-  text-align: center;
-  color: var(--muted);
-  font-size: 13px;
-  padding: 25px 10px;
-  border-top: 1px solid var(--border);
-  margin-top: 40px;
-}
-
-@media (max-width: 600px) {
-  body {
-    padding: 12px;
-  }
-
-  .welcome,
-  .material-section {
-    padding: 20px;
-  }
-
-  .material-grid {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
+    @media (max-width: 500px) {
+      .container { width: 92%; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 
 <body>
 
-<div class="container">
-
 <header>
+  <a class="back" href="second-year-second-semester.html">
+    ← Back to Year II Semester II
+  </a>
 
-  <div class="badge">
-    JUMJ PHARMA FAMILY • PHARMACY EDUCATION
-  </div>
+  <br>
+
+  <span class="badge">PHARMACY EDUCATION</span>
 
   <h1>Biostatistics</h1>
 
-  <p class="subtitle">
+  <p>
     Understand statistical methods used in pharmacy,
     medicine, and health research.
   </p>
-
-  <div class="info">
-    <span>Course Code: ComH2061</span>
-    <span>3 ECTS</span>
-    <span>Year II • Semester II</span>
-  </div>
-
 </header>
 
-<section class="welcome">
+<main class="container">
 
-  <h2>Welcome to Biostatistics</h2>
+  <section class="welcome">
+    <h2>📊 Welcome to Biostatistics</h2>
 
-  <p>
-    Biostatistics is the application of statistical principles
-    and methods to biological, medical, and health-related data.
-    It helps pharmacy students understand how research data
-    are collected, organized, analyzed, interpreted, and presented.
-  </p>
-
-  <p>
-    The course introduces important statistical concepts such
-    as descriptive statistics, probability, sampling, data
-    presentation, statistical inference, hypothesis testing,
-    and interpretation of research findings.
-  </p>
-
-  <p>
-    These skills are essential for evaluating scientific evidence,
-    understanding clinical studies, interpreting health research,
-    and making evidence-based decisions in pharmacy practice.
-  </p>
-
-  <p>
-    Select a learning category below to access the available
-    course resources.
-  </p>
-
-</section>
-
-<h2 class="section-title">Learning Materials</h2>
-
-<div class="categories">
-
-  <a class="category" href="#references">
-    <div class="symbol">📚</div>
-    <h3>Reference Materials</h3>
     <p>
-      Recommended textbooks and statistical references.
+      Biostatistics is the application of statistical principles
+      and methods to biological, medical, and health-related data.
+      It helps pharmacy students understand how research data
+      are collected, organized, analyzed, interpreted, and presented.
     </p>
-  </a>
 
-  <a class="category" href="#lectures">
-    <div class="symbol">📘</div>
-    <h3>Lecture Materials</h3>
     <p>
-      Lecture notes and learning presentations.
+      The course introduces important statistical concepts such
+      as descriptive statistics, probability, sampling, data
+      presentation, statistical inference, hypothesis testing,
+      and interpretation of research findings.
     </p>
-  </a>
 
-  <a class="category" href="#exams">
-    <div class="symbol">🏆</div>
-    <h3>Previous Exams</h3>
     <p>
-      Previous examination papers and practice resources.
+      These skills are essential for evaluating scientific evidence,
+      understanding clinical studies, interpreting health research,
+      and making evidence-based decisions in pharmacy practice.
     </p>
-  </a>
 
-</div>
+    <p><strong>Course Code:</strong> ComH2061</p>
+    <p><strong>Credit:</strong> 3 ECTS</p>
+  </section>
 
-<section class="material-section" id="references">
+  <section>
+    <div class="section-title">
+      <h2>🎓 Course Materials</h2>
+      <p>Choose a category to access your learning resources.</p>
+    </div>
 
-  <h2>📚 Reference Materials</h2>
+    <div class="grid">
 
-  <div class="empty">
-    No reference materials added yet.
-  </div>
+      <article class="card">
+        <div class="icon">📚</div>
+        <h3>Reference Materials</h3>
+        <p>
+          Recommended textbooks and statistical references.
+        </p>
+        <a class="button" href="#references">Open References</a>
+      </article>
 
-</section>
+      <article class="card">
+        <div class="icon">📘</div>
+        <h3>Lecture Materials</h3>
+        <p>
+          Lecture notes, handouts, PDFs and PowerPoint presentations.
+        </p>
+        <a class="button" href="#lectures">Open Lectures</a>
+      </article>
 
-<section class="material-section" id="lectures">
+      <article class="card">
+        <div class="icon">🏆</div>
+        <h3>Previous Exams</h3>
+        <p>
+          Past examination papers and questions to help
+          you prepare for exams.
+        </p>
+        <a class="button" href="#exams">Open Previous Exams</a>
+      </article>
 
-  <h2>📘 Lecture Materials (13 Files)</h2>
+    </div>
+  </section>
 
-  <div class="material-grid" id="lecture-list"></div>
+  <section id="references" class="resource-section">
+    <h2>📚 Reference Materials</h2>
 
-</section>
+    <div class="notice">
+      No reference materials added yet.
+    </div>
+  </section>
 
-<section class="material-section" id="exams">
+  <section id="lectures" class="resource-section">
 
-  <h2>🏆 Previous Exams</h2>
+    <h2>📘 Lecture Materials (13 Files)</h2>
 
-  <div class="empty">
-    No previous examination materials added yet.
-  </div>
+    <p style="color: var(--muted);">
+      Biostatistics lecture presentations and documents.
+      Choose View to open online or Download to save
+      the original file to your device.
+    </p>
 
-</section>
+    <div class="grid" id="lecture-list"></div>
 
-<a class="back" href="second-year-second-semester.html">
-  ← Back to Year II Semester II
-</a>
+  </section>
+
+  <section id="exams" class="resource-section">
+    <h2>🏆 Previous Exams</h2>
+
+    <div class="notice">
+      No previous examination materials added yet.
+    </div>
+  </section>
+
+</main>
 
 <footer>
-  JUMJ Pharma Family | Pharmacy Education
+  <p>JUMJ Pharma Family | Pharmacy Education 💊</p>
+  <p><a href="index.html">Visit JUMJ Pharma Family</a></p>
 </footer>
-
-</div>
 
 <script>
 
@@ -481,39 +371,33 @@ materials.forEach((filename, index) => {
   let viewURL = publicURL;
 
   if (isOffice) {
-
     viewURL =
       "https://view.officeapps.live.com/op/view.aspx?src=" +
       encodeURIComponent(publicURL);
-
   }
 
   const card =
     document.createElement("article");
 
-  card.className = "resource-card";
+  card.className = "card";
 
-  const information =
+  const icon =
     document.createElement("div");
+
+  icon.className = "icon";
+  icon.textContent = extension === "pdf" ? "📕" : "📊";
 
   const name =
-    document.createElement("div");
-
-  name.className = "resource-name";
+    document.createElement("h3");
 
   name.textContent =
     (index + 1) + ". " + filename;
 
-  const type =
-    document.createElement("div");
+  const description =
+    document.createElement("p");
 
-  type.className = "resource-type";
-
-  type.textContent =
+  description.textContent =
     extension.toUpperCase() + " • Lecture Material";
-
-  information.appendChild(name);
-  information.appendChild(type);
 
   const actions =
     document.createElement("div");
@@ -523,24 +407,26 @@ materials.forEach((filename, index) => {
   const view =
     document.createElement("a");
 
-  view.className = "view-button";
+  view.className = "button view-button";
   view.href = viewURL;
   view.target = "_blank";
   view.rel = "noopener noreferrer";
-  view.textContent = "View";
+  view.textContent = "👁 View";
 
   const download =
     document.createElement("a");
 
-  download.className = "download-button";
+  download.className = "button download-button";
   download.href = publicURL;
   download.setAttribute("download", filename);
-  download.textContent = "Download";
+  download.textContent = "⬇ Download";
 
   actions.appendChild(view);
   actions.appendChild(download);
 
-  card.appendChild(information);
+  card.appendChild(icon);
+  card.appendChild(name);
+  card.appendChild(description);
   card.appendChild(actions);
 
   lectureList.appendChild(card);
